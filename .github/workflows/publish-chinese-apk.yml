@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: publish-chinese-apk-0-3-2
+  group: publish-chinese-apk-0-3-3
   cancel-in-progress: false
 
 jobs:
@@ -25,12 +25,13 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
-      SOURCE_RUN: "47602610462"
-      SOURCE_ARTIFACT: "15968012232"
-      SOURCE_SHA: 3bfd2772f8e2b59c9cb1a816e474c27c3c6bf2fd
-      ARCHIVE_SHA256: 3035d328ba3b766b57e5b08f2169e2c41bc96e678a1ac88a98d4e77f417c6dd9
-      TAG: v0.3.2
-      APK: fitface-studio-0.3.2-debug.apk
+      SOURCE_RUN: "47608378419"
+      CHECK_RUN: "47608378503"
+      SOURCE_ARTIFACT: "15969214788"
+      SOURCE_SHA: f397711a611959d1c822c4e0568a4d1f55894566
+      ARCHIVE_SHA256: cbd736669271d2dc6051822e9aedb181a61325c691de9192afb59164025df094
+      TAG: v0.3.3
+      APK: fitface-studio-0.3.3-debug.apk
 
     steps:
       - name: Verify and download the tested artifact
@@ -39,17 +40,21 @@ jobs:
           set -euo pipefail
           gh api "repos/$GH_REPO/actions/runs/$SOURCE_RUN" > "$RUNNER_TEMP/source-run.json"
           gh api "repos/$GH_REPO/actions/artifacts/$SOURCE_ARTIFACT" > "$RUNNER_TEMP/source-artifact.json"
+          gh api "repos/$GH_REPO/actions/runs/$CHECK_RUN" > "$RUNNER_TEMP/source-check.json"
           python3 - <<'PY'
           import json, os
           from pathlib import Path
           temp = Path(os.environ['RUNNER_TEMP'])
           run = json.loads((temp / 'source-run.json').read_text())
           artifact = json.loads((temp / 'source-artifact.json').read_text())
+          check = json.loads((temp / 'source-check.json').read_text())
+          assert check['name'] == 'Check' and check['conclusion'] == 'success'
+          assert check['status'] == 'completed' and check['head_sha'] == os.environ['SOURCE_SHA']
           assert run['conclusion'] == 'success' and run['status'] == 'completed'
           assert run['head_sha'] == os.environ['SOURCE_SHA']
           assert artifact['workflow_run']['id'] == int(os.environ['SOURCE_RUN'])
           assert artifact['workflow_run']['head_sha'] == os.environ['SOURCE_SHA']
-          assert artifact['name'] == 'fitface-studio-zh-debug' and not artifact['expired']
+          assert artifact['name'] == 'startup-hotfix-candidate' and not artifact['expired']
           assert artifact['digest'] == 'sha256:' + os.environ['ARCHIVE_SHA256']
           PY
           gh api "repos/$GH_REPO/actions/artifacts/$SOURCE_ARTIFACT/zip" > "$RUNNER_TEMP/tested-apk.zip"
@@ -74,24 +79,24 @@ jobs:
         run: |
           set -euo pipefail
           cat > "$RUNNER_TEMP/chinese-release/notes.md" <<'EOF'
-          ### 新增
+          ### 修复
 
-          - 简体中文界面，覆盖表盘库、项目管理、编辑器、照片和字体工具、蓝牙安装说明、辅助功能标签及应用生成的错误提示。
-          - 中文系统自动启用中文；Android 13 及以上可在系统设置的“应用语言”中选择简体中文。
+          - 修复汉化匹配规则在 Android 上引发异常，导致应用一打开就闪退的问题。
+          - 已通过 Android 16 模拟器中的中英文首页启动检查。
 
           ---
 
           ### 下载与安装
 
-          在下方 Assets 下载 `fitface-studio-0.3.2-debug.apk`，直接在 Android 手机上安装。`SHA256SUMS.txt` 用于核对文件完整性。
+          在下方 Assets 下载 `fitface-studio-0.3.3-debug.apk`，直接在 Android 手机上安装。`SHA256SUMS.txt` 用于核对文件完整性。
 
-          - APK 内部版本：0.3.2（versionCode 32），支持 Android 9.0 及以上。
+          - APK 内部版本：0.3.3（versionCode 33），支持 Android 9.0 及以上。
           - 本次发布直接归档已通过单元测试、Lint 和 APK 构建的中文安装包，保留该构建的原有签名。
-          - 与原作者版本签名不同，无法直接覆盖原作者安装包。请先导出需要保留的项目；卸载会删除本机项目。
-          - 应用具有实验性质，尚未进行中文界面的真机验证。表盘、厂商 SDK 和第三方内容的权利仍归各自权利人所有。
+          - 本修复包与先前的 0.3.2 汉化包及原作者版本签名不同，无法直接覆盖安装。请先导出需要保留的项目；卸载会删除本机项目。
+          - 手环蓝牙传输与手环端显示未在本次修复中进行真机验证。表盘、厂商 SDK 和第三方内容的权利仍归各自权利人所有。
 
           EOF
-          printf '\n构建来源：[Check #%s](https://github.com/%s/actions/runs/%s)；源码提交：[`%s`](https://github.com/%s/commit/%s)。\n' \
+          printf '\n安装包构建：[Build #%s](https://github.com/%s/actions/runs/%s)；源码提交：[`%s`](https://github.com/%s/commit/%s)。\n' \
             "$SOURCE_RUN" "$GH_REPO" "$SOURCE_RUN" "$SOURCE_SHA" "$GH_REPO" "$SOURCE_SHA" \
             >> "$RUNNER_TEMP/chinese-release/notes.md"
           printf '\n[中文使用说明](https://github.com/%s/blob/main/README.md) · [English](https://github.com/%s/blob/main/README.en.md) · [许可与声明](https://github.com/%s/blob/main/NOTICE.md)\n\nSHA-256：\n\n```text\n' \
@@ -110,7 +115,7 @@ jobs:
               test "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["object"]["sha"])' "$RUNNER_TEMP/existing-tag.json")" = "$SOURCE_SHA"
             fi
             gh release create "$TAG" "$APK" SHA256SUMS.txt \
-              --target "$SOURCE_SHA" --title "FitFace Studio 0.3.2 简体中文版" \
+              --target "$SOURCE_SHA" --title "FitFace Studio 0.3.3 启动修复版" \
               --notes-file notes.md --draft
           fi
           # A retry may reuse the existing release only when both files are byte-identical.
@@ -118,5 +123,21 @@ jobs:
           gh release download "$TAG" --pattern "$APK" --pattern SHA256SUMS.txt --dir verify
           cmp "$APK" "verify/$APK"
           cmp SHA256SUMS.txt verify/SHA256SUMS.txt
-          gh release edit "$TAG" --draft=false --latest
+          gh release edit "$TAG" --notes-file notes.md --draft=false --latest
           gh release view "$TAG" --json url,tagName,isDraft,assets
+
+      - name: Mark the superseded startup-crash build
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release view v0.3.2 --json body --jq .body > "$RUNNER_TEMP/old-release-notes.md"
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          path = Path(os.environ['RUNNER_TEMP']) / 'old-release-notes.md'
+          text = path.read_text()
+          warning = '> **已知启动问题**：此版本在 Android 上存在启动闪退问题，请改用 [0.3.3 修复版](https://github.com/loveeasy233/fitface-studio/releases/tag/v0.3.3)。\n\n'
+          if not text.startswith('> **已知启动问题**'):
+              path.write_text(warning + text)
+          PY
+          gh release edit v0.3.2 --title "FitFace Studio 0.3.2（已知启动问题）" --notes-file "$RUNNER_TEMP/old-release-notes.md"
