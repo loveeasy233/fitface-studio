@@ -5,7 +5,7 @@
 </p>
 
 [![Build status](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml/badge.svg)](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml)
-[![Download APK](https://img.shields.io/badge/Download-Chinese_APK-00897B)](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml)
+[![Download APK](https://img.shields.io/badge/Download-Chinese_APK-00897B)](https://github.com/loveeasy233/fitface-studio/releases/latest)
 
 This is the Simplified Chinese fork of [satvikgosai/fitface-studio](https://github.com/satvikgosai/fitface-studio).
 
@@ -105,6 +105,12 @@ Internet is needed for catalogue, package and app-update downloads.
 
 ### Download the APK
 
+Open [Releases](https://github.com/loveeasy233/fitface-studio/releases/latest) and download
+`fitface-studio-0.3.2-debug.apk` under **Assets**. Install the APK directly; no extraction is
+needed. `SHA256SUMS.txt` is available alongside it for checking file integrity.
+
+Alternatively, download a workflow artifact through GitHub Actions:
+
 1. Open this fork's [Check workflow](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml).
 2. Select the latest successful run and scroll to **Artifacts**.
 3. Download **fitface-studio-zh-debug** and extract `app-debug.apk`. Downloading workflow
@@ -112,8 +118,8 @@ Internet is needed for catalogue, package and app-update downloads.
 4. Open the APK on your phone, allow installation from that browser or file manager if
    Android asks, and confirm installation.
 
-Artifacts are retained for 30 days. Future published versions may also be available on this
-fork's [Releases page](https://github.com/loveeasy233/fitface-studio/releases).
+Workflow artifacts are retained for 30 days. APK assets on Releases are not subject to this
+artifact retention period.
 
 Updating an installed app requires the same signing key. This fork's builds are signed
 differently from the upstream APK; without a fixed CI signing key, separate builds may also

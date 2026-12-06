@@ -5,7 +5,7 @@
 </p>
 
 [![构建状态](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml/badge.svg)](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml)
-[![下载中文 APK](https://img.shields.io/badge/下载-中文_APK-00897B)](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml)
+[![下载中文 APK](https://img.shields.io/badge/下载-中文_APK-00897B)](https://github.com/loveeasy233/fitface-studio/releases/latest)
 
 在 Android 手机上浏览、编辑 Fit3（SM-R390）表盘，并通过蓝牙安装到手环。
 选择一个表盘，调整背景和组件，检查预览后即可发送。修改直接作用于表盘的二进制容器，
@@ -94,13 +94,17 @@
 
 ### 下载中文 APK
 
+打开 [Releases](https://github.com/loveeasy233/fitface-studio/releases/latest)，在 **Assets** 中下载
+`fitface-studio-0.3.2-debug.apk`，直接安装即可，无需解压。旁边的 `SHA256SUMS.txt` 可用于核对文件。
+
+也可通过 GitHub Actions 下载构建产物：
+
 1. 打开本仓库的 [Check 构建页面](https://github.com/loveeasy233/fitface-studio/actions/workflows/check.yml)。
 2. 选择最近一次成功完成的运行记录，进入页面下方的 **Artifacts**。
 3. 下载 **fitface-studio-zh-debug**，解压得到 `app-debug.apk`。下载构建产物需要登录 GitHub。
 4. 在手机上打开 APK；如 Android 提示，请允许对应浏览器或文件管理器安装应用，再确认安装。
 
-构建产物保留 30 天。若以后发布正式版本，也可从本仓库的
-[Releases](https://github.com/loveeasy233/fitface-studio/releases) 下载。
+Actions 构建产物保留 30 天；Releases 中的 APK 附件不受这一保留期限制。
 
 覆盖安装要求签名密钥一致。此分支的构建签名与原作者版本不同；CI 未配置固定签名密钥时，
 不同构建之间也可能无法覆盖安装。**请先导出需要保留的项目，卸载会删除本机保存的项目。**
