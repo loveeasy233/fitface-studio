@@ -41,6 +41,7 @@ jobs:
           gh api "repos/$GH_REPO/actions/runs/$SOURCE_RUN" > "$RUNNER_TEMP/source-run.json"
           gh api "repos/$GH_REPO/actions/artifacts/$SOURCE_ARTIFACT" > "$RUNNER_TEMP/source-artifact.json"
           gh api "repos/$GH_REPO/actions/runs/$CHECK_RUN" > "$RUNNER_TEMP/source-check.json"
+          gh api "repos/$GH_REPO/compare/$SOURCE_SHA...$GITHUB_SHA" > "$RUNNER_TEMP/release-diff.json"
           python3 - <<'PY'
           import json, os
           from pathlib import Path
@@ -56,6 +57,11 @@ jobs:
           assert artifact['workflow_run']['head_sha'] == os.environ['SOURCE_SHA']
           assert artifact['name'] == 'startup-hotfix-candidate' and not artifact['expired']
           assert artifact['digest'] == 'sha256:' + os.environ['ARCHIVE_SHA256']
+          # The release commit may update workflows only; the APK source stays identical.
+          diff = json.loads((temp / 'release-diff.json').read_text())
+          assert diff['status'] in ('ahead', 'identical')
+          assert len(diff['files']) < 300
+          assert all(file['filename'].startswith('.github/workflows/') for file in diff['files'])
           PY
           gh api "repos/$GH_REPO/actions/artifacts/$SOURCE_ARTIFACT/zip" > "$RUNNER_TEMP/tested-apk.zip"
           printf '%s  %s\n' "$ARCHIVE_SHA256" "$RUNNER_TEMP/tested-apk.zip" | sha256sum --check
@@ -110,12 +116,12 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/chinese-release"
           if ! gh release view "$TAG" >/dev/null 2>&1; then
-            # No existing tag is moved. The source tag names the exact tested APK commit.
+            # No existing tag is moved. Tag this release commit, whose app source is verified above.
             if gh api "repos/$GH_REPO/git/ref/tags/$TAG" > "$RUNNER_TEMP/existing-tag.json" 2>/dev/null; then
-              test "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["object"]["sha"])' "$RUNNER_TEMP/existing-tag.json")" = "$SOURCE_SHA"
+              test "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["object"]["sha"])' "$RUNNER_TEMP/existing-tag.json")" = "$GITHUB_SHA"
             fi
             gh release create "$TAG" "$APK" SHA256SUMS.txt \
-              --target "$SOURCE_SHA" --title "FitFace Studio 0.3.3 启动修复版" \
+              --target "$GITHUB_SHA" --title "FitFace Studio 0.3.3 启动修复版" \
               --notes-file notes.md --draft
           fi
           # A retry may reuse the existing release only when both files are byte-identical.
