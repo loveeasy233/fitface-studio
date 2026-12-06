@@ -29,6 +29,13 @@ How to write this changelog
 
 ## Unreleased
 
+## 0.3.3 (code `33`) — 2026-12-06
+
+Fixed:
+
+- The app could close immediately on launch on Android phones. The home screen now opens
+  with Chinese or English selected.
+
 Added:
 
 - Simplified Chinese throughout the library, editor, photo tools, installation setup and

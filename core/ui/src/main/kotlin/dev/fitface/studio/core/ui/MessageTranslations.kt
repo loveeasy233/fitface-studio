@@ -48,7 +48,9 @@ internal class MessageTranslations(sources: List<String>, targets: List<String>)
     }
 
     private companion object {
-        val Token = Regex("\\{(\\d+)}")
-        val TargetToken = Regex("\\{(\\d+)(!?)}")
+        // Android uses ICU rather than the desktop JVM regex engine. Both literal
+        // braces must be escaped, including the closing one, before the first UI loads.
+        val Token = Regex("\\{(\\d+)\\}")
+        val TargetToken = Regex("\\{(\\d+)(!?)\\}")
     }
 }

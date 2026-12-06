@@ -11,7 +11,7 @@ This is the Simplified Chinese fork of [satvikgosai/fitface-studio](https://gith
 
 | Application ID | `dev.fitface.studio` |
 | --- | --- |
-| Version | `0.3.2` (code `32`) |
+| Version | `0.3.3` (code `33`) |
 | Android | 9.0 (SDK 28) or newer |
 | UI languages | Simplified Chinese and English |
 
@@ -106,7 +106,7 @@ Internet is needed for catalogue, package and app-update downloads.
 ### Download the APK
 
 Open [Releases](https://github.com/loveeasy233/fitface-studio/releases/latest) and download
-`fitface-studio-0.3.2-debug.apk` under **Assets**. Install the APK directly; no extraction is
+`fitface-studio-0.3.3-debug.apk` under **Assets**. Install the APK directly; no extraction is
 needed. `SHA256SUMS.txt` is available alongside it for checking file integrity.
 
 Alternatively, download a workflow artifact through GitHub Actions:

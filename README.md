@@ -18,7 +18,7 @@
 | 项目 | 信息 |
 | --- | --- |
 | 应用标识 | `dev.fitface.studio` |
-| 版本 | `0.3.2`（版本号 `32`） |
+| 版本 | `0.3.3`（版本号 `33`） |
 | 系统要求 | Android 9.0（SDK 28）及以上 |
 | 界面语言 | 简体中文、英语 |
 
@@ -95,7 +95,7 @@
 ### 下载中文 APK
 
 打开 [Releases](https://github.com/loveeasy233/fitface-studio/releases/latest)，在 **Assets** 中下载
-`fitface-studio-0.3.2-debug.apk`，直接安装即可，无需解压。旁边的 `SHA256SUMS.txt` 可用于核对文件。
+`fitface-studio-0.3.3-debug.apk`，直接安装即可，无需解压。旁边的 `SHA256SUMS.txt` 可用于核对文件。
 
 也可通过 GitHub Actions 下载构建产物：
 

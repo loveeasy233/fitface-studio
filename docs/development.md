@@ -104,8 +104,11 @@ catalogue faces — about three minutes — and checks that each one:
 - survives deleting every style's final widget, and an all-variant delete and
   duplicate of each style's first canvas widget.
 
-There is no `androidTest` source set; the Room migration test runs under
-Robolectric.
+`app/src/androidTest` contains `StartupSmokeTest`, which launches the real activity in
+Chinese and English on Android. Run `:app:connectedDebugAndroidTest` with an emulator or
+test device attached; CI runs it on Android 16 before uploading an APK. Host-JVM tests
+do not use Android's ICU regex engine: literal closing braces must be escaped too.
+The Room migration test still runs under Robolectric.
 
 `WatchProbesTest` builds containers that each test one unverified watch behaviour: an
 appended Animation, Indexed8 palette alpha, large overhangs, face IDs outside the
