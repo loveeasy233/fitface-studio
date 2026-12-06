@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FitFace Studio</string>
+    <string name="app_update_blocked_signature">此更新的签名密钥与当前安装版本不同，Android 无法直接覆盖安装。卸载后才能安装，但卸载会删除此设备上保存的所有项目。</string>
+    <string name="app_update_blocked_permission">需要在 Android 中允许此应用安装更新。</string>
+    <string name="app_update_blocked_space">此设备的可用空间不足，无法下载并安装更新。</string>
+    <string name="app_update_blocked_not_newer">发布的版本不比当前运行的版本新。</string>
+    <string name="app_update_no_settings">此设备没有允许安装应用的设置页面，无法从此处安装更新。</string>
+</resources>

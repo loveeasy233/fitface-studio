@@ -38,6 +38,19 @@ credentials are deliberately not stored in this repository.
 
 ## Test
 
+### Localisation
+
+The default resources remain English; `values-zh` supplies Simplified Chinese in every UI
+module. Android 13+ also exposes `en` and `zh-Hans` through the app language setting.
+Translate quantity resources as well as strings, retaining format argument indices and types.
+`MessageTranslations` adapts existing framework-free status messages at the UI boundary:
+the parallel `ui_legacy_message_sources` and `ui_legacy_messages` arrays must retain identical
+ordering. `{0}` preserves an interpolated value; `{0!}` explicitly translates a nested app
+message. Do not apply this adapter to user names, catalogue descriptions or technical reports.
+`ChineseResourcesTest` checks Android resource resolution and language changes, while
+`MessageTranslationsTest` checks argument preservation and whole-message matching.
+Future UI copy should use named string resources directly.
+
 ```bash
 ./gradlew -Dorg.gradle.java.home="$JBR" \
   :core:model:testDebugUnitTest :core:format:testDebugUnitTest \

@@ -1,5 +1,16 @@
 # <img src="app/store-assets/icon-512.svg" alt="FitFace Studio logo" width="23"> FitFace Studio
 
+本仓库是 [原项目](https://github.com/satvikgosai/fitface-studio)的简体中文版本。
+中文系统会自动显示中文；Android 13 及以上也可在系统设置的“应用语言”中选择简体中文。
+表盘库、编辑器、照片和字体工具、蓝牙安装说明、辅助功能标签及应用生成的错误提示均提供中文。
+应用名称、型号、文件格式、用户自定义名称和诊断协议标识保留原样。
+商店提供的表盘名称、图片内嵌文字和外部发布说明属于内容数据，不会改写。
+
+每次提交后，GitHub Actions 的 **Check** 工作流会运行测试、Lint 并构建 APK；
+构建成功后可在工作流的 **Artifacts** 中下载 **fitface-studio-zh-debug**。
+此分支使用独立签名，不能直接覆盖原作者签名的安装包。安装前请先导出需要保留的项目。
+应用内更新仅检查本仓库的发布版本。
+
 [![APK downloads](https://img.shields.io/github/downloads/satvikgosai/fitface-studio/total?label=APK%20downloads)](https://github.com/satvikgosai/fitface-studio/releases)
 
 | Application ID | `dev.fitface.studio` |

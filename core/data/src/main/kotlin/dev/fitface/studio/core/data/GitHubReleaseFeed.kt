@@ -26,7 +26,7 @@ internal object GitHubReleaseFeed {
      * one (v0.1.0 still is), so it once reported that the app had no releases at all. Do
      * not simplify this back.
      */
-    const val Endpoint = "https://api.github.com/repos/satvikgosai/fitface-studio/releases?per_page=10"
+    const val Endpoint = "https://api.github.com/repos/loveeasy233/fitface-studio/releases?per_page=10"
 
     /**
      * The asset the release workflow produces: it renames `app-debug.apk` to

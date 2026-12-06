@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="editor_text_open">添加文字</string>
+    <string name="editor_text_default">文字</string>
+    <string name="editor_subtitle_text_positioning">放置文字：拖动移动，双指缩放</string>
+    <string name="editor_text_heading">文字</string>
+    <string name="editor_text_words">文字内容</string>
+    <string name="editor_text_font">字体</string>
+    <string name="editor_text_font_file">选择字体文件（TTF 或 OTF）…</string>
+    <string name="editor_text_font_a11y">字体：%1$s</string>
+    <string name="editor_text_font_note">下方是手机上的字体。选择的字体文件仅用于绘制文字，不会保存。</string>
+    <string name="editor_text_problem_empty">请输入文字。</string>
+    <string name="editor_text_problem_long">最多 %1$d 个字符。</string>
+    <string name="editor_text_problem_lines">最多 %1$d 行。</string>
+    <string name="editor_text_problem_big">字号为 %1$d 像素时超出表盘范围。请减小字号或缩短文字。</string>
+    <string name="editor_text_note">文字以图片形式添加，手环显示与此处一致。无论手环使用哪种语言，文字均保持输入时的内容。</string>
+    <string name="editor_text_replacing">替换会删除标签“%1$s”。撤销可恢复。</string>
+    <string name="editor_text_replace">替换标签</string>
+    <string name="editor_text_no_room">没有空间添加此文字：表盘已达到手环允许的 4 MB 上限。</string>
+    <string name="editor_text_detail">添加到%1$s的最上层。添加后可像图片一样移动、缩放、旋转或删除。若要修改文字内容，请删除后重新添加。</string>
+    <string name="editor_font_sans">无衬线体</string>
+    <string name="editor_font_sans_bold">无衬线粗体</string>
+    <string name="editor_font_sans_light">无衬线细体</string>
+    <string name="editor_font_condensed">窄体</string>
+    <string name="editor_font_condensed_bold">窄体粗体</string>
+    <string name="editor_font_serif">衬线体</string>
+    <string name="editor_font_serif_bold">衬线粗体</string>
+    <string name="editor_font_monospace">等宽体</string>
+    <string name="editor_font_typewriter">打字机体</string>
+    <string name="editor_font_handwriting">手写体</string>
+    <string name="editor_font_casual">休闲体</string>
+    <string name="editor_font_small_capitals">小型大写体</string>
+    <string name="editor_widget_label">标签“%1$s”</string>
+    <string name="editor_label_detail">使用手环字体和语言显示的固定文字。</string>
+    <string name="editor_label_font_heading">字体</string>
+    <string name="editor_label_font_now">手环原有字体</string>
+    <string name="editor_label_font_info">手环使用自身的字体和语言显示“%1$s”。换用其他字体绘制时，会将其添加为图片，因此切换手环语言后文字也不会改变。</string>
+    <string name="editor_label_font_draw">使用其他字体绘制</string>
+    <string name="editor_edit_kind_text_picture">新增文字</string>
+</resources>

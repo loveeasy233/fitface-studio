@@ -258,7 +258,7 @@ private fun UpdateBody(state: UpdateDialogState) {
                 UpdatePhase.READY -> stringResource(R.string.ui_update_ready, state.availableVersion)
                 UpdatePhase.INSTALLING -> stringResource(R.string.ui_update_installing)
                 UpdatePhase.BLOCKED, UpdatePhase.FAILED ->
-                    state.message ?: stringResource(R.string.ui_update_failed_fallback)
+                    state.message?.let { localizedMessage(it) } ?: stringResource(R.string.ui_update_failed_fallback)
             },
             style = MaterialTheme.typography.bodyMedium,
         )

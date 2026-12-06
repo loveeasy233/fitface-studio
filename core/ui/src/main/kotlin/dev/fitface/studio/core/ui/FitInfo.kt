@@ -181,7 +181,7 @@ fun FitInfoLink(
 @Composable
 fun InfoText(text: String, modifier: Modifier = Modifier) {
     Text(
-        text,
+        localizedMessage(text),
         modifier = modifier,
         style = MaterialTheme.typography.bodySmall,
         color = MaterialTheme.colorScheme.onSurface,
@@ -192,7 +192,7 @@ fun InfoText(text: String, modifier: Modifier = Modifier) {
 @Composable
 fun InfoFacts(text: String, modifier: Modifier = Modifier) {
     Text(
-        text,
+        localizedMessage(text),
         modifier = modifier,
         style = FitFaceType.numeric,
         color = MaterialTheme.colorScheme.onSurfaceVariant,

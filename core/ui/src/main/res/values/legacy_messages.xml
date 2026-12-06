@@ -1,0 +1,1055 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string-array name="ui_legacy_message_sources" translatable="false">
+        <item>"The selected image could not be opened"</item>
+        <item>"The selected image dimensions are invalid"</item>
+        <item>"The selected image could not be decoded"</item>
+        <item>"Target dimensions must be positive"</item>
+        <item>"This font file is too large. Choose one under 32 MB."</item>
+        <item>"This font file could not be opened. Choose it again."</item>
+        <item>"This file is not a font this phone can read. Choose a TTF or OTF file."</item>
+        <item>"This file has no video in it."</item>
+        <item>"This video could not be read."</item>
+        <item>"This video is too short to move. Choose a longer one."</item>
+        <item>"No frame of this video could be read."</item>
+        <item>"This video could not be opened."</item>
+        <item>"No published build could be found to compare against."</item>
+        <item>"This app could not read its own version, so there is nothing to compare."</item>
+        <item>"The update could not be checked. Try again."</item>
+        <item>"The catalogue returned no compatible Fit3 faces."</item>
+        <item>"Style {0} is not available for {1}"</item>
+        <item>"The store did not provide a download for {0}."</item>
+        <item>"The store returned an invalid package address for {0}."</item>
+        <item>"The watch-face catalogue could not be reached."</item>
+        <item>"The watch-face catalogue could not be reached. Check your connection."</item>
+        <item>"That watch-face package is larger than the 32 MiB safety limit."</item>
+        <item>"The watch-face package download failed."</item>
+        <item>"The download was redirected to an untrusted address."</item>
+        <item>"The watch-face package download was incomplete."</item>
+        <item>"The watch-face package download failed. Try again."</item>
+        <item>"The watch-face catalogue did not return any faces."</item>
+        <item>"The store returned an invalid download response."</item>
+        <item>"The catalogue response could not be read."</item>
+        <item>"This face\'s package does not say it takes photos, so none can be sent to it."</item>
+        <item>"This photo has too much fine detail for the watch\'s memory. Choose another, or zoom in on part of it."</item>
+        <item>"This photo could not be read. Choose a PNG or JPEG."</item>
+        <item>"The update service could not be reached."</item>
+        <item>"Update checks are rate-limited right now. Try again later."</item>
+        <item>"The update service could not be reached. Check your connection."</item>
+        <item>"That update is larger than the {0} MiB safety limit."</item>
+        <item>"That update\'s address could not be read."</item>
+        <item>"That update is served from an address this app does not trust."</item>
+        <item>"The update download failed."</item>
+        <item>"The update download was redirected to an untrusted address."</item>
+        <item>"The update download was incomplete."</item>
+        <item>"The update download failed. Try again."</item>
+        <item>"The update could not be handed to the installer."</item>
+        <item>"Android did not offer its install confirmation."</item>
+        <item>"Android refused the update because it conflicts with the installed copy."</item>
+        <item>"There was not enough room to install the update."</item>
+        <item>"Android refused the update as incompatible with this device."</item>
+        <item>"The update did not install."</item>
+        <item>"The installer stopped without saying why."</item>
+        <item>"The downloaded package belongs to a different face. Try again."</item>
+        <item>"Choose the source watch face again."</item>
+        <item>"The target project changed. Open the importer again."</item>
+        <item>"Preview this widget again before adding it."</item>
+        <item>"The project changed after the preview. Preview the import again."</item>
+        <item>"Widget imported from face {0} into {1}"</item>
+        <item>"The target project changed. Open the background picker again."</item>
+        <item>"Review this background again before applying it."</item>
+        <item>"The project changed after the preview. Review the background again."</item>
+        <item>"Background imported from face {0}"</item>
+        <item>"This picture could not be read. Choose a PNG or JPEG."</item>
+        <item>"The project changed. Choose the picture again."</item>
+        <item>"Choose the picture again."</item>
+        <item>"The project changed. Open Clock font again."</item>
+        <item>"None of these is drawn from pictures a font can redraw here."</item>
+        <item>"This font has none of these characters. Choose another."</item>
+        <item>"Choose the font again before applying it."</item>
+        <item>"The project changed after the preview. Choose the font again."</item>
+        <item>"This clock is already in its own font."</item>
+        <item>"The store returned the wrong watch-face package. Nothing was saved."</item>
+        <item>"A custom face is built from Info_4, and this is a different face."</item>
+        <item>"The custom face could not be given its own number. Nothing was saved."</item>
+        <item>"The custom face could not be built from Info_4. Nothing was saved."</item>
+        <item>"Info_4 has changed in the store since custom faces were written for it, so one cannot be made from it yet."</item>
+        <item>"That recent project no longer exists"</item>
+        <item>"This project\'s package is missing. Download the face again."</item>
+        <item>"That project no longer exists."</item>
+        <item>"This project\'s package is missing, so it cannot be copied. Download the face again."</item>
+        <item>"This project\'s package is missing, so it cannot be exported. Download the face again."</item>
+        <item>"That location could not be written to."</item>
+        <item>"That project could not be exported."</item>
+        <item>"That file cannot be imported: {0}"</item>
+        <item>"That project file describes one watch face and carries another."</item>
+        <item>"This session state requires a newer project archive schema."</item>
+        <item>"Imported artwork requires project archive schema 2."</item>
+        <item>"This project\'s saved edit metadata is missing."</item>
+        <item>"Invalid saved edit metadata."</item>
+        <item>"This project\'s saved edit is missing."</item>
+        <item>"This project\'s saved edit data is too large."</item>
+        <item>"That file could not be opened."</item>
+        <item>"That file is too large to be an exported project."</item>
+        <item>"That project\'s saved edit is larger than the watch will accept ({0}), so it was not imported."</item>
+        <item>"That project\'s saved edit is not a readable watch-face container."</item>
+        <item>"That project\'s saved edit would not be accepted by the watch, so it was not imported."</item>
+        <item>"That project\'s saved edit does not belong to the watch face beside it."</item>
+        <item>"No editable style entries found"</item>
+        <item>"No style of this face has a full-face background image to replace — it draws its widgets straight onto black."</item>
+        <item>"The project changed while the image was being prepared. Try applying it again."</item>
+        <item>"Manual background placement"</item>
+        <item>"There is no background here to remove."</item>
+        <item>"Background removed"</item>
+        <item>"This face already has a background in at least one style, so it takes a same-size replacement instead."</item>
+        <item>"This face declares no panel geometry, so there is no size to add a background at."</item>
+        <item>"Added a full-face background to the always-on display"</item>
+        <item>"Added a full-face background to {0} alone"</item>
+        <item>"Added a full-face background"</item>
+        <item>"Added a full-face background to {0} of {1} styles, the rest left on black to stay under the watch\'s size ceiling"</item>
+        <item>"This GIF could not be read."</item>
+        <item>"The picture is placed entirely off the face. Move it back onto the face."</item>
+        <item>"The project changed while the GIF was being prepared. Try adding it again."</item>
+        <item>"Added a moving background to {0}: {1} frames, {2} stored, of {3}x{4} at {5},{6}, {7} steps of {8} ms"</item>
+        <item>"This style has no moving background to remove."</item>
+        <item>"A moving picture must fit on the face without covering all of it."</item>
+        <item>"The project changed while the moving picture was being prepared. Try adding it again."</item>
+        <item>"Added a moving picture to {0}: {1}x{2}, {3} frames, {4} stored, {5} steps of {6} ms"</item>
+        <item>"That {0} could not be opened."</item>
+        <item>"That {0} is larger than {1} MB, too large to use."</item>
+        <item>"No style of this face has a full-face background image to tint — it draws its widgets straight onto black."</item>
+        <item>"Pair widget position/color"</item>
+        <item>"This widget\'s original colour is not known, so it cannot be reset."</item>
+        <item>"This face has no full-face background image to resize."</item>
+        <item>"Background resize + pointer relocation"</item>
+        <item>"Widget layers rearranged in {0}"</item>
+        <item>"This picture\'s original artwork is unknown, so it cannot be turned safely."</item>
+        <item>"This widget\'s original artwork is unknown, so it cannot be resized safely."</item>
+        <item>"Duplicate widget"</item>
+        <item>"The face-picker thumbnail is rendered from a numbered style. Select one to update it."</item>
+        <item>"The selected style is no longer part of this face."</item>
+        <item>"The project changed. Review the styles again before deleting."</item>
+        <item>"Unused styles deleted"</item>
+        <item>"This project no longer exists."</item>
+        <item>"The project\'s saved edit data is missing or too large."</item>
+        <item>"The project\'s saved edit metadata cannot be read."</item>
+        <item>"The saved edit is too large."</item>
+        <item>"This project\'s saved edit needs a newer app or is incomplete."</item>
+        <item>"Imported artwork requires an atomic checkpoint."</item>
+        <item>"Download a watch face from Marketplace first"</item>
+        <item>"This face is customised on the watch, not shipped as an editable container. Its package has no watch-face binary, so there is nothing for FitFace Studio to open."</item>
+        <item>"That package holds no Fit3 watch-face binary."</item>
+        <item>"That package is not a compatible Fit3 watch face."</item>
+        <item>"This face has a non-numeric ID and cannot be installed."</item>
+        <item>"The container filename does not match its face ID, so it will not be installed."</item>
+        <item>"FitFace Studio could not work out which style to activate."</item>
+        <item>"The edited watch face is truncated."</item>
+        <item>"The edited watch face is {0}, over the {1} the watch accepts. It would install without updating the face, so it is not sent. Reset the project edits and try a smaller change."</item>
+        <item>"The edited watch face no longer parses and will not be installed."</item>
+        <item>"The edited watch face lost its container signature."</item>
+        <item>"The edited watch face failed validation and will not be installed."</item>
+        <item>"The edited watch face has a damaged layout and will not be installed."</item>
+        <item>"The edited watch face did not round-trip byte-identically."</item>
+        <item>"The edited watch face has no style entries left."</item>
+        <item>"The edited watch face does not describe itself consistently, so it will not be installed. Reset project edits to restore the original face."</item>
+        <item>"Unknown style: {0}"</item>
+        <item>"Checking watch setup…"</item>
+        <item>"Finding the watch for transfer… Tap Allow if you are asked to let FitFace Studio access your accessory."</item>
+        <item>"Reconnect the watch in its companion app, then find it again."</item>
+        <item>"Prepare connection"</item>
+        <item>"Send install request"</item>
+        <item>"The watch did not answer. Find it again, and tap Allow if you are asked to let FitFace Studio access your accessory. If it still times out, check the watch is connected in the companion app — the stock plugin has to be holding it for this step."</item>
+        <item>"Accessory initialization timed out. Restart setup and retry."</item>
+        <item>"The install request timed out. Check the watch, then reconnect it and discover again before retrying."</item>
+        <item>"The direct transfer stopped responding. Reconnect the watch in the companion app and discover again before retrying."</item>
+        <item>"BIN verified → channel closed"</item>
+        <item>"The Fit3 is not connected, and discovery needs it to be. {0}, reconnect the watch in the companion app, then discover again — the channel is only released afterwards."</item>
+        <item>"The connected accessory does not expose {0}."</item>
+        <item>"Peer discovery failed: {0} ({1})"</item>
+        <item>"Sending photo {0} of {1}."</item>
+        <item>"BIN hash verified. Opening the direct transfer; this one ends exactly on a window boundary."</item>
+        <item>"BIN hash verified. Opening the direct transfer."</item>
+        <item>"Photo {0} of {1}: window {2} of {3} accepted."</item>
+        <item>"Fit3 accepted window {0} of {1}."</item>
+        <item>"Photo {0} of {1} sent."</item>
+        <item>"OTA agent is unavailable"</item>
+        <item>"Watch-face agent disappeared after transfer"</item>
+        <item>"Transfer checked. Sending the install request."</item>
+        <item>"Install request delivered. Check the Fit3, then reconnect it in the companion app. {0}."</item>
+        <item>"Remove request sent. Check the Photos face on the watch, then reconnect it in the companion app. {0}."</item>
+        <item>"Request sent to show that photo. Check the Photos face on the watch, then reconnect it in the companion app. {0}."</item>
+        <item>"Photos request sent. Check the Photos face on the watch, then reconnect it in the companion app. {0}."</item>
+        <item>"Sent request {0} of {1} to the Photos face."</item>
+        <item>"Asking the watch to remove the photos."</item>
+        <item>"Asking the watch to show the photo."</item>
+        <item>"Photos transferred. Adding them to the Photos face."</item>
+        <item>"Watch-face agent is unavailable"</item>
+        <item>"Grant FitFace Studio Nearby devices access first"</item>
+        <item>"Discovery needs the watch connected, and the stock plugin is what keeps it connected. Turn the plugin\'s Nearby access back on, reconnect the watch, then discover — the channel is only released afterwards."</item>
+        <item>"Preparing the watch connection…"</item>
+        <item>"Discover both Fit3 peers before sending."</item>
+        <item>"Complete step 4 to let the stock plugin release the accessory channel before sending."</item>
+        <item>"Checking the face file…"</item>
+        <item>"Opening the Photos face\'s settings on the watch…"</item>
+        <item>"Channel handoff acknowledged. Ready to send."</item>
+        <item>"Edit applied. Ready to send the updated face."</item>
+        <item>"Edit applied. Set up direct install again to send it."</item>
+        <item>"The accessory framework returned the wrong watch-face agent type"</item>
+        <item>"Watch-face agent"</item>
+        <item>"The accessory framework returned the wrong OTA agent type"</item>
+        <item>"Found one watch service; waiting for the other…"</item>
+        <item>"Watch found. Complete step 4 to free the connection."</item>
+        <item>"Turn the plugin\'s Nearby access back on if you revoked it"</item>
+        <item>"Re-enable the plugin if you disabled it"</item>
+        <item>"The accessory framework this phone needs is not reachable. Connect the watch in its companion app once, then try again."</item>
+        <item>"The accessory channel could not be opened. Connect the watch in its companion app, then discover the peers again."</item>
+        <item>"Grant FitFace Studio Nearby devices access."</item>
+        <item>"Discovery needs the watch connected by the stock plugin. {0}, reconnect, then discover."</item>
+        <item>"Connect the watch in its companion app, then find it for transfer."</item>
+        <item>"The watch refused the install because its battery is low. Charge it, then send again."</item>
+        <item>"The watch could not find the transferred file. Send it again."</item>
+        <item>"The watch rejected the face\'s format, so the face on it is unchanged."</item>
+        <item>"The watch\'s face list is full. Remove a face on the watch, then send again."</item>
+        <item>"The watch has no room for another face. Remove a face on the watch, then send again."</item>
+        <item>"Invalid window index {0}"</item>
+        <item>"Accessory message transaction {0} reported {1}"</item>
+        <item>"A transfer is already running"</item>
+        <item>"The cached OTA peer is gone — the watch has to be connected and discovered again before it can be sent to."</item>
+        <item>"Frozen file size or SHA-256 changed"</item>
+        <item>"Unable to send Fit3 file metadata"</item>
+        <item>"Unable to open the Fit3 transfer channel"</item>
+        <item>"Direct Fit3 SPP channel acquired"</item>
+        <item>"Fit3 accepted the transfer negotiation"</item>
+        <item>"Fit3 accepted the file descriptor"</item>
+        <item>"Fit3 asked for window {0} of {1} again"</item>
+        <item>"Window {0} exceeded its retry limit"</item>
+        <item>"Acknowledged {0} of {1} payload bytes"</item>
+        <item>"Fit3 verified the photo"</item>
+        <item>"Fit3 verified the complete BIN"</item>
+        <item>"Fit3 closed the transfer cleanly"</item>
+        <item>"This phone exposes no Bluetooth adapter."</item>
+        <item>"Bluetooth is turned off. Turn it on, then send again."</item>
+        <item>"FitFace Studio no longer has Nearby devices access, so it cannot see the bonded watch. Grant it again, then send."</item>
+        <item>"Timed out waiting for Fit3 protocol response"</item>
+        <item>"SPP input closed"</item>
+        <item>"The Fit3 transfer was cancelled before the watch answered"</item>
+        <item>"No bonded Fit3 (SM-R390) on this phone. Pair the watch in the companion app first."</item>
+        <item>"This phone has {0} bonded Fit3 watches and none of them is connected. Connect the one you want in the companion app, then send again."</item>
+        <item>"No background to show"</item>
+        <item>"The watch\'s Photos face is full. Remove photos, then send again."</item>
+        <item>"The watch refused a photo\'s file name."</item>
+        <item>"The watch refused the Photos face\'s new settings."</item>
+        <item>"Photos message failed with code {0}"</item>
+        <item>"Install message failed with code {0}"</item>
+        <item>"The cached watch-face peer is gone — the watch has to be connected and discovered again."</item>
+        <item>"A Photos request is already in flight"</item>
+        <item>"Photos message send failed"</item>
+        <item>"The cached watch-face peer is gone — the watch has to be connected and discovered again before the install request can be sent."</item>
+        <item>"An install request is already in flight"</item>
+        <item>"Install send failed"</item>
+        <item>"No command to send"</item>
+        <item>"This source style has no background image. Choose another style."</item>
+        <item>"The source background has a different panel size. Choose another face."</item>
+        <item>"This picture\'s colour format cannot be drawn in a font."</item>
+        <item>"A saved clock font names a picture this face does not have."</item>
+        <item>"A saved clock font is damaged."</item>
+        <item>"A saved clock font does not match its picture."</item>
+        <item>"This widget already uses that rotation."</item>
+        <item>"A {0} widget cannot be rotated."</item>
+        <item>"This text box is too large to rotate safely. Its angle can still be reset to zero."</item>
+        <item>"Arc angles are whole degrees."</item>
+        <item>"This arc\'s range cannot be turned safely."</item>
+        <item>"Line angles are whole degrees."</item>
+        <item>"A line with no length has no direction to turn."</item>
+        <item>"This line is too long to turn at its current size. Make it smaller first."</item>
+        <item>"Turned line endpoints must fit signed 16-bit integers."</item>
+        <item>"Move or resize this widget."</item>
+        <item>"This widget’s position cannot be measured safely, so moving is disabled. Its other properties stay unchanged."</item>
+        <item>"Covers the whole face. Replace it from Background instead of dragging it."</item>
+        <item>"This hand rotates, so use the arrows to move it."</item>
+        <item>"No selectable outline. Use the arrows to move it."</item>
+        <item>"Drag to move, or change its colour."</item>
+        <item>"Move or resize this widget without increasing the file size."</item>
+        <item>"You can move this widget, but its artwork cannot be resized safely."</item>
+        <item>"Drag to move; Value color schema is opaque"</item>
+        <item>"Drag to move. Other properties stay unchanged."</item>
+        <item>"This edit needs {0}; the watch accepts 4 MiB. Delete unused styles to make room."</item>
+        <item>"This file is not a GIF."</item>
+        <item>"This GIF is damaged."</item>
+        <item>"This GIF is {0}×{1}; one frame of it needs more than {2} MB."</item>
+        <item>"This GIF\'s frame timing is damaged."</item>
+        <item>"This GIF is too large to read: its frames would need more than {0} MB."</item>
+        <item>"A frame of this GIF is {0}×{1}, larger than its {2}×{3} screen."</item>
+        <item>"A frame of this GIF has no colours."</item>
+        <item>"A frame of this GIF is damaged."</item>
+        <item>"This GIF is damaged after frame {0}."</item>
+        <item>"This GIF has no frames."</item>
+        <item>"This GIF is cut short."</item>
+        <item>"A moving background must lie on the panel."</item>
+        <item>"This style already has a moving background. Remove it first."</item>
+        <item>"The target style is not tightly packed."</item>
+        <item>"The moving picture\'s position exceeds the coordinate range."</item>
+        <item>"The target widget index table cannot accept another record."</item>
+        <item>"A picture must fit on the face without covering all of it."</item>
+        <item>"That size is not one this picture can be resized to."</item>
+        <item>"The picture\'s position exceeds the coordinate range."</item>
+        <item>"Widget identities belong to another face."</item>
+        <item>"Invalid original variant identities."</item>
+        <item>"Missing widget identities."</item>
+        <item>"The edited entry paths do not belong to this face."</item>
+        <item>"Style deletion requires its shared resource metadata."</item>
+        <item>"Unexpected added resources."</item>
+        <item>"Shared imported resources are missing or inconsistent."</item>
+        <item>"A saved artwork turn is invalid."</item>
+        <item>"A saved artwork turn names artwork this face does not have."</item>
+        <item>"A saved clock font names artwork this face does not have."</item>
+        <item>"A saved clock font is invalid."</item>
+        <item>"The saved style picker does not match its surviving styles."</item>
+        <item>"Incomplete widget identities."</item>
+        <item>"A widget\'s original artwork is missing or inconsistent."</item>
+        <item>"Two native widgets claim the same identity."</item>
+        <item>"The selected widget changed. Select it again."</item>
+        <item>"This widget is already at that layer boundary."</item>
+        <item>"Full-face background layers stay fixed. Choose a layer on this side of the background."</item>
+        <item>"This style has an unsupported alignment, so its layers cannot be rearranged safely."</item>
+        <item>"This layer move would change a widget\'s alignment. These widgets need their current relative order."</item>
+        <item>"Styles are not consecutive."</item>
+        <item>"The style picker cannot be safely renumbered."</item>
+        <item>"Style deletion introduced {0}"</item>
+        <item>"Artwork turns in whole degrees."</item>
+        <item>"A {0} widget\'s artwork cannot be turned."</item>
+        <item>"A full-face background is replaced from Background, not turned."</item>
+        <item>"This picture\'s colour format cannot be turned."</item>
+        <item>"This widget\'s position cannot be measured, so its artwork cannot be turned."</item>
+        <item>"A turned widget\'s position must fit signed 16-bit integers."</item>
+        <item>"Resource path is too long."</item>
+        <item>"This widget is no longer present."</item>
+        <item>"This widget type cannot be added safely yet."</item>
+        <item>"The watch controls this time-zone widget, so it cannot be added safely."</item>
+        <item>"This widget’s positioning is not supported."</item>
+        <item>"Full-face backgrounds belong on the Background page."</item>
+        <item>"The two faces have different panel dimensions."</item>
+        <item>"The import introduced an invalid resource reference."</item>
+        <item>"The target font table is not supported."</item>
+        <item>"This import needs another text font, but all 10 of this face\'s font slots are in use by its text widgets. Remove an imported text widget, then try again."</item>
+        <item>"This widget\'s text dictionary is missing."</item>
+        <item>"Localized dictionaries do not have matching index tables."</item>
+        <item>"A required locale has no English fallback dictionary."</item>
+        <item>"A donor text reference is out of range."</item>
+        <item>"The dictionary index space is exhausted."</item>
+        <item>"A donor or target dictionary is not valid UTF-8."</item>
+        <item>"Dictionary indexing for data source {0} is not supported for import."</item>
+        <item>"The donor\'s dynamic text table is incomplete."</item>
+        <item>"A dictionary item exceeds the firmware byte limit."</item>
+        <item>"Imported placement exceeds the coordinate range."</item>
+        <item>"Imported artwork belongs to a different original face."</item>
+        <item>"Invalid imported artwork table."</item>
+        <item>"Duplicate imported artwork identity."</item>
+        <item>"This project has too much saved imported artwork. Start a new project to add more."</item>
+        <item>"Invalid imported artwork identity."</item>
+        <item>"A moving picture is saved as imported artwork."</item>
+        <item>"Invalid donor identity."</item>
+        <item>"An added picture names a donor face."</item>
+        <item>"Invalid imported artwork size."</item>
+        <item>"Invalid imported widget type."</item>
+        <item>"Imported placement is not independent of the donor."</item>
+        <item>"An added picture is not one Static placed on the panel."</item>
+        <item>"Two origins claim the same widget."</item>
+        <item>"Imported widget identity is missing or inconsistent."</item>
+        <item>"Unexpected resource added to the face."</item>
+        <item>"A native font binding was replaced."</item>
+        <item>"A native text dictionary was replaced."</item>
+        <item>"Complication group"</item>
+        <item>"All 50 custom face numbers (201–250) are in use. Delete a custom face you no longer need, then try again."</item>
+        <item>"Package source key is invalid"</item>
+        <item>"Package face ID is invalid"</item>
+        <item>"Style ID must fit in one byte"</item>
+        <item>"Downloaded package is empty"</item>
+        <item>"A still image at a fixed position."</item>
+        <item>"Images that change with a live reading."</item>
+        <item>"An image sequence played by the watch."</item>
+        <item>"The hour, minute or second hand."</item>
+        <item>"A live reading drawn with the watch’s font."</item>
+        <item>"A straight line."</item>
+        <item>"Text and readings combined, such as a date."</item>
+        <item>"A curved gauge drawn from its own artwork."</item>
+        <item>"A curved gauge drawn from stored colour and thickness."</item>
+        <item>"A straight gauge."</item>
+        <item>"A group of live readings the watch lays out itself."</item>
+        <item>"Accepted by the watch but drawn as nothing."</item>
+        <item>"Type preserved verbatim; only its position is interpreted."</item>
+        <item>"Face ID must be 1 to 255 for the Fit3 install command"</item>
+        <item>"Sampler ID must be 0 to {0} for the Fit3 install command"</item>
+        <item>"Binary filename does not match face ID {0}"</item>
+        <item>"Watch-face binary is empty"</item>
+        <item>"Watch-face binary exceeds the 16 MiB direct-install limit"</item>
+        <item>"SHA-256 must be lowercase hexadecimal"</item>
+        <item>"Watch-face binary does not match its frozen SHA-256"</item>
+        <item>"Widget arrangement is unavailable"</item>
+        <item>"Widget rotation is unavailable"</item>
+        <item>"Clock options are 1 to 255"</item>
+        <item>"No clock options"</item>
+        <item>"A clock option is listed twice"</item>
+        <item>"The default clock is not among the options"</item>
+        <item>"A photo for the watch must be 1 to {0} bytes"</item>
+        <item>"Face ID must be 1 to 255"</item>
+        <item>"The Photos face holds at most {0} photos"</item>
+        <item>"The face\'s own backgrounds are not named like ones"</item>
+        <item>"A photo name is not &lt;md5&gt;.png"</item>
+        <item>"A background is listed twice"</item>
+        <item>"A removed photo is still listed"</item>
+        <item>"Every photo sent is listed once"</item>
+        <item>"The shown background is not listed"</item>
+        <item>"The PNG is truncated"</item>
+        <item>"A PNG chunk runs past the file"</item>
+        <item>"A PNG chunk\'s CRC is wrong"</item>
+        <item>"The PNG does not start with its header"</item>
+        <item>"The PNG is {0}x{1}, not {2}x{3}"</item>
+        <item>"The PNG is not 8-bit RGB or RGBA"</item>
+        <item>"The PNG uses an unsupported compression, filter or interlace"</item>
+        <item>"The PNG does not end at IEND"</item>
+        <item>"Choose numbered styles to delete."</item>
+        <item>"Keep at least one style."</item>
+        <item>"A selected widget is no longer on the face."</item>
+        <item>"The operation could not be applied"</item>
+        <item>"Only one frame of this video could be read."</item>
+        <item>"This picture is too small to add."</item>
+        <item>"Choose at least one part of the clock to redraw."</item>
+        <item>"This font could not be drawn. Choose another."</item>
+        <item>"This text is too big for the face. Make it smaller or shorter."</item>
+        <item>"This text is too long. Use up to {0} characters."</item>
+        <item>"This text has too many lines. Use up to {0}."</item>
+        <item>"There is nothing to draw. Type some text."</item>
+        <item>"The text was added, but the label is still there: {0}"</item>
+        <item>"The watch companion app is not installed on this phone"</item>
+        <item>"The watch plugin\'s settings are unavailable"</item>
+        <item>"FitFace Studio no longer has permission to access that file. Choose it again."</item>
+        <item>"The selected image is too large to process safely. Try a smaller image."</item>
+        <item>"The catalogue has no Photos face to send photos to."</item>
+        <item>"FitFace Studio no longer has permission to read that photo. Choose it again."</item>
+        <item>"The photos could not be prepared"</item>
+        <item>"The open project changed. Close and try again."</item>
+        <item>"This face has no editable variants."</item>
+        <item>"This widget could not be added."</item>
+        <item>"The widget could not be imported. Try again."</item>
+        <item>"The downloaded package could not be opened safely."</item>
+        <item>"That watch-face operation could not be completed"</item>
+        <item>"This face is customised on the watch and cannot be edited here."</item>
+        <item>"Image"</item>
+        <item>"Sprite"</item>
+        <item>"Animation"</item>
+        <item>"Clock hand"</item>
+        <item>"Value"</item>
+        <item>"Rule"</item>
+        <item>"Composite"</item>
+        <item>"Image arc"</item>
+        <item>"Vector arc"</item>
+        <item>"Bar"</item>
+        <item>"Reserved"</item>
+        <item>"Other"</item>
+        <item>"constant zero"</item>
+        <item>"hour"</item>
+        <item>"hour tens"</item>
+        <item>"hour units"</item>
+        <item>"AM/PM"</item>
+        <item>"minute"</item>
+        <item>"minute tens"</item>
+        <item>"minute units"</item>
+        <item>"second"</item>
+        <item>"second tens"</item>
+        <item>"second units"</item>
+        <item>"weekday"</item>
+        <item>"day of month"</item>
+        <item>"day tens"</item>
+        <item>"day units"</item>
+        <item>"month"</item>
+        <item>"month tens"</item>
+        <item>"month units"</item>
+        <item>"year"</item>
+        <item>"year thousands"</item>
+        <item>"year hundreds"</item>
+        <item>"year tens"</item>
+        <item>"year units"</item>
+        <item>"steps"</item>
+        <item>"battery"</item>
+        <item>"heart rate"</item>
+        <item>"calories"</item>
+        <item>"distance"</item>
+        <item>"temperature"</item>
+        <item>"weather icon"</item>
+        <item>"active minutes"</item>
+        <item>"floors"</item>
+        <item>"complication group"</item>
+        <item>"blood oxygen"</item>
+        <item>"sleep"</item>
+        <item>"second clock hour tens"</item>
+        <item>"second clock hour units"</item>
+        <item>"second clock minute tens"</item>
+        <item>"second clock minute units"</item>
+        <item>"water"</item>
+        <item>"second time zone"</item>
+        <item>"weather description"</item>
+        <item>"second zone month"</item>
+        <item>"second zone weekday"</item>
+        <item>"second zone day"</item>
+        <item>"second zone AM/PM"</item>
+        <item>"CONTAIN"</item>
+        <item>"COVER"</item>
+        <item>"STRETCH"</item>
+        <item>"NATIVE"</item>
+        <item>"Font file"</item>
+        <item>"image"</item>
+        <item>"video"</item>
+        <item>"GIF"</item>
+        <item>"Ready to send."</item>
+        <item>"Find watch"</item>
+        <item>"Check face file"</item>
+        <item>"Send face"</item>
+        <item>"Request sent"</item>
+        <item>"Fixed"</item>
+        <item>"Added"</item>
+        <item>"There is no room on this face for even one frame of a moving background. Delete unused styles to make room."</item>
+        <item>"There is no room on this face for even one frame of a moving picture this size. Delete unused styles to make room."</item>
+        <item>"This widget is what {0} other widget is positioned against, so removing it would move it. Move or remove that widget first."</item>
+        <item>"This widget is what {0} other widgets are positioned against, so removing it would move them. Move or remove those widgets first."</item>
+        <item>"Clock font changed {0}"</item>
+        <item>"Clock font reset {0}"</item>
+        <item>"Widget colour changed {0}"</item>
+        <item>"Widget colour reset {0}"</item>
+        <item>"Widget artwork turned {0}"</item>
+        <item>"Widget duplicated {0}"</item>
+        <item>"Face-picker thumbnail re-rendered for {0}"</item>
+        <item>"on the always-on display"</item>
+        <item>"across all styles"</item>
+        <item>"on selected style"</item>
+        <item>"{0} returned no unique peer"</item>
+        <item>"{0} initialization failed: {1} {2}"</item>
+        <item>"OTA agent"</item>
+    </string-array>
+    <string-array name="ui_legacy_messages">
+        <item>"The selected image could not be opened"</item>
+        <item>"The selected image dimensions are invalid"</item>
+        <item>"The selected image could not be decoded"</item>
+        <item>"Target dimensions must be positive"</item>
+        <item>"This font file is too large. Choose one under 32 MB."</item>
+        <item>"This font file could not be opened. Choose it again."</item>
+        <item>"This file is not a font this phone can read. Choose a TTF or OTF file."</item>
+        <item>"This file has no video in it."</item>
+        <item>"This video could not be read."</item>
+        <item>"This video is too short to move. Choose a longer one."</item>
+        <item>"No frame of this video could be read."</item>
+        <item>"This video could not be opened."</item>
+        <item>"No published build could be found to compare against."</item>
+        <item>"This app could not read its own version, so there is nothing to compare."</item>
+        <item>"The update could not be checked. Try again."</item>
+        <item>"The catalogue returned no compatible Fit3 faces."</item>
+        <item>"Style {0} is not available for {1}"</item>
+        <item>"The store did not provide a download for {0}."</item>
+        <item>"The store returned an invalid package address for {0}."</item>
+        <item>"The watch-face catalogue could not be reached."</item>
+        <item>"The watch-face catalogue could not be reached. Check your connection."</item>
+        <item>"That watch-face package is larger than the 32 MiB safety limit."</item>
+        <item>"The watch-face package download failed."</item>
+        <item>"The download was redirected to an untrusted address."</item>
+        <item>"The watch-face package download was incomplete."</item>
+        <item>"The watch-face package download failed. Try again."</item>
+        <item>"The watch-face catalogue did not return any faces."</item>
+        <item>"The store returned an invalid download response."</item>
+        <item>"The catalogue response could not be read."</item>
+        <item>"This face\'s package does not say it takes photos, so none can be sent to it."</item>
+        <item>"This photo has too much fine detail for the watch\'s memory. Choose another, or zoom in on part of it."</item>
+        <item>"This photo could not be read. Choose a PNG or JPEG."</item>
+        <item>"The update service could not be reached."</item>
+        <item>"Update checks are rate-limited right now. Try again later."</item>
+        <item>"The update service could not be reached. Check your connection."</item>
+        <item>"That update is larger than the {0} MiB safety limit."</item>
+        <item>"That update\'s address could not be read."</item>
+        <item>"That update is served from an address this app does not trust."</item>
+        <item>"The update download failed."</item>
+        <item>"The update download was redirected to an untrusted address."</item>
+        <item>"The update download was incomplete."</item>
+        <item>"The update download failed. Try again."</item>
+        <item>"The update could not be handed to the installer."</item>
+        <item>"Android did not offer its install confirmation."</item>
+        <item>"Android refused the update because it conflicts with the installed copy."</item>
+        <item>"There was not enough room to install the update."</item>
+        <item>"Android refused the update as incompatible with this device."</item>
+        <item>"The update did not install."</item>
+        <item>"The installer stopped without saying why."</item>
+        <item>"The downloaded package belongs to a different face. Try again."</item>
+        <item>"Choose the source watch face again."</item>
+        <item>"The target project changed. Open the importer again."</item>
+        <item>"Preview this widget again before adding it."</item>
+        <item>"The project changed after the preview. Preview the import again."</item>
+        <item>"Widget imported from face {0} into {1}"</item>
+        <item>"The target project changed. Open the background picker again."</item>
+        <item>"Review this background again before applying it."</item>
+        <item>"The project changed after the preview. Review the background again."</item>
+        <item>"Background imported from face {0}"</item>
+        <item>"This picture could not be read. Choose a PNG or JPEG."</item>
+        <item>"The project changed. Choose the picture again."</item>
+        <item>"Choose the picture again."</item>
+        <item>"The project changed. Open Clock font again."</item>
+        <item>"None of these is drawn from pictures a font can redraw here."</item>
+        <item>"This font has none of these characters. Choose another."</item>
+        <item>"Choose the font again before applying it."</item>
+        <item>"The project changed after the preview. Choose the font again."</item>
+        <item>"This clock is already in its own font."</item>
+        <item>"The store returned the wrong watch-face package. Nothing was saved."</item>
+        <item>"A custom face is built from Info_4, and this is a different face."</item>
+        <item>"The custom face could not be given its own number. Nothing was saved."</item>
+        <item>"The custom face could not be built from Info_4. Nothing was saved."</item>
+        <item>"Info_4 has changed in the store since custom faces were written for it, so one cannot be made from it yet."</item>
+        <item>"That recent project no longer exists"</item>
+        <item>"This project\'s package is missing. Download the face again."</item>
+        <item>"That project no longer exists."</item>
+        <item>"This project\'s package is missing, so it cannot be copied. Download the face again."</item>
+        <item>"This project\'s package is missing, so it cannot be exported. Download the face again."</item>
+        <item>"That location could not be written to."</item>
+        <item>"That project could not be exported."</item>
+        <item>"That file cannot be imported: {0}"</item>
+        <item>"That project file describes one watch face and carries another."</item>
+        <item>"This session state requires a newer project archive schema."</item>
+        <item>"Imported artwork requires project archive schema 2."</item>
+        <item>"This project\'s saved edit metadata is missing."</item>
+        <item>"Invalid saved edit metadata."</item>
+        <item>"This project\'s saved edit is missing."</item>
+        <item>"This project\'s saved edit data is too large."</item>
+        <item>"That file could not be opened."</item>
+        <item>"That file is too large to be an exported project."</item>
+        <item>"That project\'s saved edit is larger than the watch will accept ({0}), so it was not imported."</item>
+        <item>"That project\'s saved edit is not a readable watch-face container."</item>
+        <item>"That project\'s saved edit would not be accepted by the watch, so it was not imported."</item>
+        <item>"That project\'s saved edit does not belong to the watch face beside it."</item>
+        <item>"No editable style entries found"</item>
+        <item>"No style of this face has a full-face background image to replace — it draws its widgets straight onto black."</item>
+        <item>"The project changed while the image was being prepared. Try applying it again."</item>
+        <item>"Manual background placement"</item>
+        <item>"There is no background here to remove."</item>
+        <item>"Background removed"</item>
+        <item>"This face already has a background in at least one style, so it takes a same-size replacement instead."</item>
+        <item>"This face declares no panel geometry, so there is no size to add a background at."</item>
+        <item>"Added a full-face background to the always-on display"</item>
+        <item>"Added a full-face background to {0} alone"</item>
+        <item>"Added a full-face background"</item>
+        <item>"Added a full-face background to {0} of {1} styles, the rest left on black to stay under the watch\'s size ceiling"</item>
+        <item>"This GIF could not be read."</item>
+        <item>"The picture is placed entirely off the face. Move it back onto the face."</item>
+        <item>"The project changed while the GIF was being prepared. Try adding it again."</item>
+        <item>"Added a moving background to {0}: {1} frames, {2} stored, of {3}x{4} at {5},{6}, {7} steps of {8} ms"</item>
+        <item>"This style has no moving background to remove."</item>
+        <item>"A moving picture must fit on the face without covering all of it."</item>
+        <item>"The project changed while the moving picture was being prepared. Try adding it again."</item>
+        <item>"Added a moving picture to {0}: {1}x{2}, {3} frames, {4} stored, {5} steps of {6} ms"</item>
+        <item>"That {0} could not be opened."</item>
+        <item>"That {0} is larger than {1} MB, too large to use."</item>
+        <item>"No style of this face has a full-face background image to tint — it draws its widgets straight onto black."</item>
+        <item>"Pair widget position/color"</item>
+        <item>"This widget\'s original colour is not known, so it cannot be reset."</item>
+        <item>"This face has no full-face background image to resize."</item>
+        <item>"Background resize + pointer relocation"</item>
+        <item>"Widget layers rearranged in {0}"</item>
+        <item>"This picture\'s original artwork is unknown, so it cannot be turned safely."</item>
+        <item>"This widget\'s original artwork is unknown, so it cannot be resized safely."</item>
+        <item>"Duplicate widget"</item>
+        <item>"The face-picker thumbnail is rendered from a numbered style. Select one to update it."</item>
+        <item>"The selected style is no longer part of this face."</item>
+        <item>"The project changed. Review the styles again before deleting."</item>
+        <item>"Unused styles deleted"</item>
+        <item>"This project no longer exists."</item>
+        <item>"The project\'s saved edit data is missing or too large."</item>
+        <item>"The project\'s saved edit metadata cannot be read."</item>
+        <item>"The saved edit is too large."</item>
+        <item>"This project\'s saved edit needs a newer app or is incomplete."</item>
+        <item>"Imported artwork requires an atomic checkpoint."</item>
+        <item>"Download a watch face from Marketplace first"</item>
+        <item>"This face is customised on the watch, not shipped as an editable container. Its package has no watch-face binary, so there is nothing for FitFace Studio to open."</item>
+        <item>"That package holds no Fit3 watch-face binary."</item>
+        <item>"That package is not a compatible Fit3 watch face."</item>
+        <item>"This face has a non-numeric ID and cannot be installed."</item>
+        <item>"The container filename does not match its face ID, so it will not be installed."</item>
+        <item>"FitFace Studio could not work out which style to activate."</item>
+        <item>"The edited watch face is truncated."</item>
+        <item>"The edited watch face is {0}, over the {1} the watch accepts. It would install without updating the face, so it is not sent. Reset the project edits and try a smaller change."</item>
+        <item>"The edited watch face no longer parses and will not be installed."</item>
+        <item>"The edited watch face lost its container signature."</item>
+        <item>"The edited watch face failed validation and will not be installed."</item>
+        <item>"The edited watch face has a damaged layout and will not be installed."</item>
+        <item>"The edited watch face did not round-trip byte-identically."</item>
+        <item>"The edited watch face has no style entries left."</item>
+        <item>"The edited watch face does not describe itself consistently, so it will not be installed. Reset project edits to restore the original face."</item>
+        <item>"Unknown style: {0}"</item>
+        <item>"Checking watch setup…"</item>
+        <item>"Finding the watch for transfer… Tap Allow if you are asked to let FitFace Studio access your accessory."</item>
+        <item>"Reconnect the watch in its companion app, then find it again."</item>
+        <item>"Prepare connection"</item>
+        <item>"Send install request"</item>
+        <item>"The watch did not answer. Find it again, and tap Allow if you are asked to let FitFace Studio access your accessory. If it still times out, check the watch is connected in the companion app — the stock plugin has to be holding it for this step."</item>
+        <item>"Accessory initialization timed out. Restart setup and retry."</item>
+        <item>"The install request timed out. Check the watch, then reconnect it and discover again before retrying."</item>
+        <item>"The direct transfer stopped responding. Reconnect the watch in the companion app and discover again before retrying."</item>
+        <item>"BIN verified → channel closed"</item>
+        <item>"The Fit3 is not connected, and discovery needs it to be. {0}, reconnect the watch in the companion app, then discover again — the channel is only released afterwards."</item>
+        <item>"The connected accessory does not expose {0}."</item>
+        <item>"Peer discovery failed: {0} ({1})"</item>
+        <item>"Sending photo {0} of {1}."</item>
+        <item>"BIN hash verified. Opening the direct transfer; this one ends exactly on a window boundary."</item>
+        <item>"BIN hash verified. Opening the direct transfer."</item>
+        <item>"Photo {0} of {1}: window {2} of {3} accepted."</item>
+        <item>"Fit3 accepted window {0} of {1}."</item>
+        <item>"Photo {0} of {1} sent."</item>
+        <item>"OTA agent is unavailable"</item>
+        <item>"Watch-face agent disappeared after transfer"</item>
+        <item>"Transfer checked. Sending the install request."</item>
+        <item>"Install request delivered. Check the Fit3, then reconnect it in the companion app. {0}."</item>
+        <item>"Remove request sent. Check the Photos face on the watch, then reconnect it in the companion app. {0}."</item>
+        <item>"Request sent to show that photo. Check the Photos face on the watch, then reconnect it in the companion app. {0}."</item>
+        <item>"Photos request sent. Check the Photos face on the watch, then reconnect it in the companion app. {0}."</item>
+        <item>"Sent request {0} of {1} to the Photos face."</item>
+        <item>"Asking the watch to remove the photos."</item>
+        <item>"Asking the watch to show the photo."</item>
+        <item>"Photos transferred. Adding them to the Photos face."</item>
+        <item>"Watch-face agent is unavailable"</item>
+        <item>"Grant FitFace Studio Nearby devices access first"</item>
+        <item>"Discovery needs the watch connected, and the stock plugin is what keeps it connected. Turn the plugin\'s Nearby access back on, reconnect the watch, then discover — the channel is only released afterwards."</item>
+        <item>"Preparing the watch connection…"</item>
+        <item>"Discover both Fit3 peers before sending."</item>
+        <item>"Complete step 4 to let the stock plugin release the accessory channel before sending."</item>
+        <item>"Checking the face file…"</item>
+        <item>"Opening the Photos face\'s settings on the watch…"</item>
+        <item>"Channel handoff acknowledged. Ready to send."</item>
+        <item>"Edit applied. Ready to send the updated face."</item>
+        <item>"Edit applied. Set up direct install again to send it."</item>
+        <item>"The accessory framework returned the wrong watch-face agent type"</item>
+        <item>"Watch-face agent"</item>
+        <item>"The accessory framework returned the wrong OTA agent type"</item>
+        <item>"Found one watch service; waiting for the other…"</item>
+        <item>"Watch found. Complete step 4 to free the connection."</item>
+        <item>"Turn the plugin\'s Nearby access back on if you revoked it"</item>
+        <item>"Re-enable the plugin if you disabled it"</item>
+        <item>"The accessory framework this phone needs is not reachable. Connect the watch in its companion app once, then try again."</item>
+        <item>"The accessory channel could not be opened. Connect the watch in its companion app, then discover the peers again."</item>
+        <item>"Grant FitFace Studio Nearby devices access."</item>
+        <item>"Discovery needs the watch connected by the stock plugin. {0}, reconnect, then discover."</item>
+        <item>"Connect the watch in its companion app, then find it for transfer."</item>
+        <item>"The watch refused the install because its battery is low. Charge it, then send again."</item>
+        <item>"The watch could not find the transferred file. Send it again."</item>
+        <item>"The watch rejected the face\'s format, so the face on it is unchanged."</item>
+        <item>"The watch\'s face list is full. Remove a face on the watch, then send again."</item>
+        <item>"The watch has no room for another face. Remove a face on the watch, then send again."</item>
+        <item>"Invalid window index {0}"</item>
+        <item>"Accessory message transaction {0} reported {1}"</item>
+        <item>"A transfer is already running"</item>
+        <item>"The cached OTA peer is gone — the watch has to be connected and discovered again before it can be sent to."</item>
+        <item>"Frozen file size or SHA-256 changed"</item>
+        <item>"Unable to send Fit3 file metadata"</item>
+        <item>"Unable to open the Fit3 transfer channel"</item>
+        <item>"Direct Fit3 SPP channel acquired"</item>
+        <item>"Fit3 accepted the transfer negotiation"</item>
+        <item>"Fit3 accepted the file descriptor"</item>
+        <item>"Fit3 asked for window {0} of {1} again"</item>
+        <item>"Window {0} exceeded its retry limit"</item>
+        <item>"Acknowledged {0} of {1} payload bytes"</item>
+        <item>"Fit3 verified the photo"</item>
+        <item>"Fit3 verified the complete BIN"</item>
+        <item>"Fit3 closed the transfer cleanly"</item>
+        <item>"This phone exposes no Bluetooth adapter."</item>
+        <item>"Bluetooth is turned off. Turn it on, then send again."</item>
+        <item>"FitFace Studio no longer has Nearby devices access, so it cannot see the bonded watch. Grant it again, then send."</item>
+        <item>"Timed out waiting for Fit3 protocol response"</item>
+        <item>"SPP input closed"</item>
+        <item>"The Fit3 transfer was cancelled before the watch answered"</item>
+        <item>"No bonded Fit3 (SM-R390) on this phone. Pair the watch in the companion app first."</item>
+        <item>"This phone has {0} bonded Fit3 watches and none of them is connected. Connect the one you want in the companion app, then send again."</item>
+        <item>"No background to show"</item>
+        <item>"The watch\'s Photos face is full. Remove photos, then send again."</item>
+        <item>"The watch refused a photo\'s file name."</item>
+        <item>"The watch refused the Photos face\'s new settings."</item>
+        <item>"Photos message failed with code {0}"</item>
+        <item>"Install message failed with code {0}"</item>
+        <item>"The cached watch-face peer is gone — the watch has to be connected and discovered again."</item>
+        <item>"A Photos request is already in flight"</item>
+        <item>"Photos message send failed"</item>
+        <item>"The cached watch-face peer is gone — the watch has to be connected and discovered again before the install request can be sent."</item>
+        <item>"An install request is already in flight"</item>
+        <item>"Install send failed"</item>
+        <item>"No command to send"</item>
+        <item>"This source style has no background image. Choose another style."</item>
+        <item>"The source background has a different panel size. Choose another face."</item>
+        <item>"This picture\'s colour format cannot be drawn in a font."</item>
+        <item>"A saved clock font names a picture this face does not have."</item>
+        <item>"A saved clock font is damaged."</item>
+        <item>"A saved clock font does not match its picture."</item>
+        <item>"This widget already uses that rotation."</item>
+        <item>"A {0} widget cannot be rotated."</item>
+        <item>"This text box is too large to rotate safely. Its angle can still be reset to zero."</item>
+        <item>"Arc angles are whole degrees."</item>
+        <item>"This arc\'s range cannot be turned safely."</item>
+        <item>"Line angles are whole degrees."</item>
+        <item>"A line with no length has no direction to turn."</item>
+        <item>"This line is too long to turn at its current size. Make it smaller first."</item>
+        <item>"Turned line endpoints must fit signed 16-bit integers."</item>
+        <item>"Move or resize this widget."</item>
+        <item>"This widget’s position cannot be measured safely, so moving is disabled. Its other properties stay unchanged."</item>
+        <item>"Covers the whole face. Replace it from Background instead of dragging it."</item>
+        <item>"This hand rotates, so use the arrows to move it."</item>
+        <item>"No selectable outline. Use the arrows to move it."</item>
+        <item>"Drag to move, or change its colour."</item>
+        <item>"Move or resize this widget without increasing the file size."</item>
+        <item>"You can move this widget, but its artwork cannot be resized safely."</item>
+        <item>"Drag to move; Value color schema is opaque"</item>
+        <item>"Drag to move. Other properties stay unchanged."</item>
+        <item>"This edit needs {0}; the watch accepts 4 MiB. Delete unused styles to make room."</item>
+        <item>"This file is not a GIF."</item>
+        <item>"This GIF is damaged."</item>
+        <item>"This GIF is {0}×{1}; one frame of it needs more than {2} MB."</item>
+        <item>"This GIF\'s frame timing is damaged."</item>
+        <item>"This GIF is too large to read: its frames would need more than {0} MB."</item>
+        <item>"A frame of this GIF is {0}×{1}, larger than its {2}×{3} screen."</item>
+        <item>"A frame of this GIF has no colours."</item>
+        <item>"A frame of this GIF is damaged."</item>
+        <item>"This GIF is damaged after frame {0}."</item>
+        <item>"This GIF has no frames."</item>
+        <item>"This GIF is cut short."</item>
+        <item>"A moving background must lie on the panel."</item>
+        <item>"This style already has a moving background. Remove it first."</item>
+        <item>"The target style is not tightly packed."</item>
+        <item>"The moving picture\'s position exceeds the coordinate range."</item>
+        <item>"The target widget index table cannot accept another record."</item>
+        <item>"A picture must fit on the face without covering all of it."</item>
+        <item>"That size is not one this picture can be resized to."</item>
+        <item>"The picture\'s position exceeds the coordinate range."</item>
+        <item>"Widget identities belong to another face."</item>
+        <item>"Invalid original variant identities."</item>
+        <item>"Missing widget identities."</item>
+        <item>"The edited entry paths do not belong to this face."</item>
+        <item>"Style deletion requires its shared resource metadata."</item>
+        <item>"Unexpected added resources."</item>
+        <item>"Shared imported resources are missing or inconsistent."</item>
+        <item>"A saved artwork turn is invalid."</item>
+        <item>"A saved artwork turn names artwork this face does not have."</item>
+        <item>"A saved clock font names artwork this face does not have."</item>
+        <item>"A saved clock font is invalid."</item>
+        <item>"The saved style picker does not match its surviving styles."</item>
+        <item>"Incomplete widget identities."</item>
+        <item>"A widget\'s original artwork is missing or inconsistent."</item>
+        <item>"Two native widgets claim the same identity."</item>
+        <item>"The selected widget changed. Select it again."</item>
+        <item>"This widget is already at that layer boundary."</item>
+        <item>"Full-face background layers stay fixed. Choose a layer on this side of the background."</item>
+        <item>"This style has an unsupported alignment, so its layers cannot be rearranged safely."</item>
+        <item>"This layer move would change a widget\'s alignment. These widgets need their current relative order."</item>
+        <item>"Styles are not consecutive."</item>
+        <item>"The style picker cannot be safely renumbered."</item>
+        <item>"Style deletion introduced {0}"</item>
+        <item>"Artwork turns in whole degrees."</item>
+        <item>"A {0} widget\'s artwork cannot be turned."</item>
+        <item>"A full-face background is replaced from Background, not turned."</item>
+        <item>"This picture\'s colour format cannot be turned."</item>
+        <item>"This widget\'s position cannot be measured, so its artwork cannot be turned."</item>
+        <item>"A turned widget\'s position must fit signed 16-bit integers."</item>
+        <item>"Resource path is too long."</item>
+        <item>"This widget is no longer present."</item>
+        <item>"This widget type cannot be added safely yet."</item>
+        <item>"The watch controls this time-zone widget, so it cannot be added safely."</item>
+        <item>"This widget’s positioning is not supported."</item>
+        <item>"Full-face backgrounds belong on the Background page."</item>
+        <item>"The two faces have different panel dimensions."</item>
+        <item>"The import introduced an invalid resource reference."</item>
+        <item>"The target font table is not supported."</item>
+        <item>"This import needs another text font, but all 10 of this face\'s font slots are in use by its text widgets. Remove an imported text widget, then try again."</item>
+        <item>"This widget\'s text dictionary is missing."</item>
+        <item>"Localized dictionaries do not have matching index tables."</item>
+        <item>"A required locale has no English fallback dictionary."</item>
+        <item>"A donor text reference is out of range."</item>
+        <item>"The dictionary index space is exhausted."</item>
+        <item>"A donor or target dictionary is not valid UTF-8."</item>
+        <item>"Dictionary indexing for data source {0} is not supported for import."</item>
+        <item>"The donor\'s dynamic text table is incomplete."</item>
+        <item>"A dictionary item exceeds the firmware byte limit."</item>
+        <item>"Imported placement exceeds the coordinate range."</item>
+        <item>"Imported artwork belongs to a different original face."</item>
+        <item>"Invalid imported artwork table."</item>
+        <item>"Duplicate imported artwork identity."</item>
+        <item>"This project has too much saved imported artwork. Start a new project to add more."</item>
+        <item>"Invalid imported artwork identity."</item>
+        <item>"A moving picture is saved as imported artwork."</item>
+        <item>"Invalid donor identity."</item>
+        <item>"An added picture names a donor face."</item>
+        <item>"Invalid imported artwork size."</item>
+        <item>"Invalid imported widget type."</item>
+        <item>"Imported placement is not independent of the donor."</item>
+        <item>"An added picture is not one Static placed on the panel."</item>
+        <item>"Two origins claim the same widget."</item>
+        <item>"Imported widget identity is missing or inconsistent."</item>
+        <item>"Unexpected resource added to the face."</item>
+        <item>"A native font binding was replaced."</item>
+        <item>"A native text dictionary was replaced."</item>
+        <item>"Complication group"</item>
+        <item>"All 50 custom face numbers (201–250) are in use. Delete a custom face you no longer need, then try again."</item>
+        <item>"Package source key is invalid"</item>
+        <item>"Package face ID is invalid"</item>
+        <item>"Style ID must fit in one byte"</item>
+        <item>"Downloaded package is empty"</item>
+        <item>"A still image at a fixed position."</item>
+        <item>"Images that change with a live reading."</item>
+        <item>"An image sequence played by the watch."</item>
+        <item>"The hour, minute or second hand."</item>
+        <item>"A live reading drawn with the watch’s font."</item>
+        <item>"A straight line."</item>
+        <item>"Text and readings combined, such as a date."</item>
+        <item>"A curved gauge drawn from its own artwork."</item>
+        <item>"A curved gauge drawn from stored colour and thickness."</item>
+        <item>"A straight gauge."</item>
+        <item>"A group of live readings the watch lays out itself."</item>
+        <item>"Accepted by the watch but drawn as nothing."</item>
+        <item>"Type preserved verbatim; only its position is interpreted."</item>
+        <item>"Face ID must be 1 to 255 for the Fit3 install command"</item>
+        <item>"Sampler ID must be 0 to {0} for the Fit3 install command"</item>
+        <item>"Binary filename does not match face ID {0}"</item>
+        <item>"Watch-face binary is empty"</item>
+        <item>"Watch-face binary exceeds the 16 MiB direct-install limit"</item>
+        <item>"SHA-256 must be lowercase hexadecimal"</item>
+        <item>"Watch-face binary does not match its frozen SHA-256"</item>
+        <item>"Widget arrangement is unavailable"</item>
+        <item>"Widget rotation is unavailable"</item>
+        <item>"Clock options are 1 to 255"</item>
+        <item>"No clock options"</item>
+        <item>"A clock option is listed twice"</item>
+        <item>"The default clock is not among the options"</item>
+        <item>"A photo for the watch must be 1 to {0} bytes"</item>
+        <item>"Face ID must be 1 to 255"</item>
+        <item>"The Photos face holds at most {0} photos"</item>
+        <item>"The face\'s own backgrounds are not named like ones"</item>
+        <item>"A photo name is not &lt;md5&gt;.png"</item>
+        <item>"A background is listed twice"</item>
+        <item>"A removed photo is still listed"</item>
+        <item>"Every photo sent is listed once"</item>
+        <item>"The shown background is not listed"</item>
+        <item>"The PNG is truncated"</item>
+        <item>"A PNG chunk runs past the file"</item>
+        <item>"A PNG chunk\'s CRC is wrong"</item>
+        <item>"The PNG does not start with its header"</item>
+        <item>"The PNG is {0}x{1}, not {2}x{3}"</item>
+        <item>"The PNG is not 8-bit RGB or RGBA"</item>
+        <item>"The PNG uses an unsupported compression, filter or interlace"</item>
+        <item>"The PNG does not end at IEND"</item>
+        <item>"Choose numbered styles to delete."</item>
+        <item>"Keep at least one style."</item>
+        <item>"A selected widget is no longer on the face."</item>
+        <item>"The operation could not be applied"</item>
+        <item>"Only one frame of this video could be read."</item>
+        <item>"This picture is too small to add."</item>
+        <item>"Choose at least one part of the clock to redraw."</item>
+        <item>"This font could not be drawn. Choose another."</item>
+        <item>"This text is too big for the face. Make it smaller or shorter."</item>
+        <item>"This text is too long. Use up to {0} characters."</item>
+        <item>"This text has too many lines. Use up to {0}."</item>
+        <item>"There is nothing to draw. Type some text."</item>
+        <item>"The text was added, but the label is still there: {0}"</item>
+        <item>"The watch companion app is not installed on this phone"</item>
+        <item>"The watch plugin\'s settings are unavailable"</item>
+        <item>"FitFace Studio no longer has permission to access that file. Choose it again."</item>
+        <item>"The selected image is too large to process safely. Try a smaller image."</item>
+        <item>"The catalogue has no Photos face to send photos to."</item>
+        <item>"FitFace Studio no longer has permission to read that photo. Choose it again."</item>
+        <item>"The photos could not be prepared"</item>
+        <item>"The open project changed. Close and try again."</item>
+        <item>"This face has no editable variants."</item>
+        <item>"This widget could not be added."</item>
+        <item>"The widget could not be imported. Try again."</item>
+        <item>"The downloaded package could not be opened safely."</item>
+        <item>"That watch-face operation could not be completed"</item>
+        <item>"This face is customised on the watch and cannot be edited here."</item>
+        <item>"Image"</item>
+        <item>"Sprite"</item>
+        <item>"Animation"</item>
+        <item>"Clock hand"</item>
+        <item>"Value"</item>
+        <item>"Rule"</item>
+        <item>"Composite"</item>
+        <item>"Image arc"</item>
+        <item>"Vector arc"</item>
+        <item>"Bar"</item>
+        <item>"Reserved"</item>
+        <item>"Other"</item>
+        <item>"constant zero"</item>
+        <item>"hour"</item>
+        <item>"hour tens"</item>
+        <item>"hour units"</item>
+        <item>"AM/PM"</item>
+        <item>"minute"</item>
+        <item>"minute tens"</item>
+        <item>"minute units"</item>
+        <item>"second"</item>
+        <item>"second tens"</item>
+        <item>"second units"</item>
+        <item>"weekday"</item>
+        <item>"day of month"</item>
+        <item>"day tens"</item>
+        <item>"day units"</item>
+        <item>"month"</item>
+        <item>"month tens"</item>
+        <item>"month units"</item>
+        <item>"year"</item>
+        <item>"year thousands"</item>
+        <item>"year hundreds"</item>
+        <item>"year tens"</item>
+        <item>"year units"</item>
+        <item>"steps"</item>
+        <item>"battery"</item>
+        <item>"heart rate"</item>
+        <item>"calories"</item>
+        <item>"distance"</item>
+        <item>"temperature"</item>
+        <item>"weather icon"</item>
+        <item>"active minutes"</item>
+        <item>"floors"</item>
+        <item>"complication group"</item>
+        <item>"blood oxygen"</item>
+        <item>"sleep"</item>
+        <item>"second clock hour tens"</item>
+        <item>"second clock hour units"</item>
+        <item>"second clock minute tens"</item>
+        <item>"second clock minute units"</item>
+        <item>"water"</item>
+        <item>"second time zone"</item>
+        <item>"weather description"</item>
+        <item>"second zone month"</item>
+        <item>"second zone weekday"</item>
+        <item>"second zone day"</item>
+        <item>"second zone AM/PM"</item>
+        <item>"CONTAIN"</item>
+        <item>"COVER"</item>
+        <item>"STRETCH"</item>
+        <item>"NATIVE"</item>
+        <item>"Font file"</item>
+        <item>"image"</item>
+        <item>"video"</item>
+        <item>"GIF"</item>
+        <item>"Ready to send."</item>
+        <item>"Find watch"</item>
+        <item>"Check face file"</item>
+        <item>"Send face"</item>
+        <item>"Request sent"</item>
+        <item>"Fixed"</item>
+        <item>"Added"</item>
+        <item>"There is no room on this face for even one frame of a moving background. Delete unused styles to make room."</item>
+        <item>"There is no room on this face for even one frame of a moving picture this size. Delete unused styles to make room."</item>
+        <item>"This widget is what {0} other widget is positioned against, so removing it would move it. Move or remove that widget first."</item>
+        <item>"This widget is what {0} other widgets are positioned against, so removing it would move them. Move or remove those widgets first."</item>
+        <item>"Clock font changed {0}"</item>
+        <item>"Clock font reset {0}"</item>
+        <item>"Widget colour changed {0}"</item>
+        <item>"Widget colour reset {0}"</item>
+        <item>"Widget artwork turned {0}"</item>
+        <item>"Widget duplicated {0}"</item>
+        <item>"Face-picker thumbnail re-rendered for {0}"</item>
+        <item>"on the always-on display"</item>
+        <item>"across all styles"</item>
+        <item>"on selected style"</item>
+        <item>"{0} returned no unique peer"</item>
+        <item>"{0} initialization failed: {1} {2}"</item>
+        <item>"OTA agent"</item>
+    </string-array>
+</resources>

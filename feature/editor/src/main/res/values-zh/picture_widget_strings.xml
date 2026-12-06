@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="editor_media_choose">添加图片、GIF 或视频</string>
+    <string name="editor_subtitle_picture_positioning">放置图片：拖动移动，双指缩放</string>
+    <string name="editor_picture_fact">图片</string>
+    <string name="editor_picture_detail">添加到%1$s的最上层。添加后可像其他组件一样移动、缩放、旋转或删除。</string>
+    <string name="editor_moving_picture_fact">动态图片</string>
+    <string name="editor_moving_picture_detail">添加到%1$s的最上层。添加后可像其他组件一样移动或删除。请在此设置尺寸，动态图片添加后无法缩放。</string>
+    <string name="editor_moving_picture_size_now">请现在设置尺寸：添加后无法更改</string>
+    <string name="editor_picture_aod_note">在息屏显示中，图片的每个像素都会保持点亮，耗电会增加。</string>
+    <string name="editor_image_colour">颜色</string>
+    <string name="editor_image_colour_detail">按亮度统一着色：白色部分变为所选颜色，黑色及透明部分保持原样。可先将图形处理为白色，再在此着色。</string>
+    <string name="editor_image_colour_original">原始颜色</string>
+    <string name="editor_image_colour_hex">自定义颜色，#RRGGBB</string>
+    <string name="editor_picture_scope">新增图片：修改仅作用于添加时的样式。</string>
+    <string name="editor_moving_picture_scope">新增动态图片：修改仅作用于添加时的样式。</string>
+    <string name="editor_picture_full_size">完整图片尺寸</string>
+    <string name="editor_delete_body_picture">删除图片及其图像资源。撤销可恢复。</string>
+    <plurals name="editor_remove_set_added">
+        <item quantity="other">删除 %1$d 张新增图片及其图像资源。</item>
+    </plurals>
+    <string name="editor_edit_kind_picture">新增图片</string>
+</resources>

@@ -1,5 +1,9 @@
 package dev.fitface.studio.feature.library
 
+import dev.fitface.studio.core.ui.localizedMessage
+
+import dev.fitface.studio.core.ui.rememberMessageTranslator
+
 import android.text.format.DateUtils
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -128,11 +132,12 @@ fun LibraryRoute(
     }
     // Cleared after the snackbar has been shown: clearing first changed this effect's
     // key mid-`showSnackbar` and cancelled it, so the message only flickered.
+    val translateMessage = rememberMessageTranslator()
     val message = state.error
     LaunchedEffect(message?.id) {
         if (message == null) return@LaunchedEffect
         try {
-            snackbar.showSnackbar(message.text)
+            snackbar.showSnackbar(translateMessage(message.text))
         } finally {
             viewModel.clearError(message.id)
         }
@@ -652,7 +657,7 @@ private fun CatalogUnavailable(reason: String?, onRefresh: () -> Unit) {
             // The panel used to assert a connection fault whatever had happened, which is
             // how a store rejecting this phone's locale read as a network problem on a
             // phone with five bars and Wi-Fi.
-            reason ?: stringResource(R.string.library_unavailable_detail),
+            reason?.let { localizedMessage(it) } ?: stringResource(R.string.library_unavailable_detail),
             modifier = Modifier.padding(top = 8.dp),
             style = MaterialTheme.typography.bodyMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,

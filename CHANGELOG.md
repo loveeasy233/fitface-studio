@@ -27,6 +27,14 @@ How to write this changelog
   that strays from that.
 -->
 
+## Unreleased
+
+Added:
+
+- Simplified Chinese throughout the library, editor, photo tools, installation setup and
+  application dialogs, including accessibility labels and application-generated errors.
+- Per-app language selection on Android 13 and newer.
+
 ## 0.3.2 (code `32`) — 2026-12-04
 
 Fixed:

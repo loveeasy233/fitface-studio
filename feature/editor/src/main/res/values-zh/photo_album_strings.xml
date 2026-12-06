@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="editor_photos_title">照片表盘</string>
+    <string name="editor_photos_subtitle_reading">表盘 %1$s</string>
+    <string name="editor_photos_subtitle_choose">选择照片</string>
+    <string name="editor_photos_subtitle_placing">第 %1$d 张照片，共 %2$d 张</string>
+    <string name="editor_photos_subtitle_styles">选择时钟样式</string>
+    <string name="editor_photos_details_label">照片详情</string>
+    <string name="editor_photos_intro">照片将发送到手环自带的照片表盘，与 Galaxy Wearable 的发送方式相同。此表盘最多容纳 %1$d 张照片。发送时正在调整的照片将作为当前显示的照片。</string>
+    <string name="editor_photos_loading">正在读取照片表盘…</string>
+    <string name="editor_photos_loading_percent">正在读取照片表盘… %1$d%%</string>
+    <string name="editor_photos_retry">@string/ui_try_again</string>
+    <string name="editor_photos_none_picked">尚未选择照片</string>
+    <string name="editor_photos_full">照片表盘已满。请先从表盘中移除照片。</string>
+    <plurals name="editor_photos_dropped">
+        <item quantity="other">已略过 %1$d 张照片：照片表盘空间不足。</item>
+    </plurals>
+    <string name="editor_photos_thumb_a11y">第 %1$d 张照片，共 %2$d 张，%3$s</string>
+    <string name="editor_photos_thumb_selected_a11y">第 %1$d 张照片，共 %2$d 张，%3$s，发送后显示</string>
+    <string name="editor_photos_status_new">新增</string>
+    <string name="editor_photos_status_changed">已重新调整</string>
+    <string name="editor_photos_status_sent">已在手环上</string>
+    <string name="editor_photos_status_no_copy">已在手环上，未保留副本</string>
+    <string name="editor_photos_shown_label">当前显示</string>
+    <string name="editor_photos_preview_a11y">表盘上的第 %1$d 张照片。拖动移动，双指缩放。</string>
+    <string name="editor_photos_preview_fixed_a11y">表盘上的第 %1$d 张照片。</string>
+    <string name="editor_photos_remove_one">移出</string>
+    <string name="editor_photos_take_off">从手环移除</string>
+    <string name="editor_photos_taken_off">照片将在发送后从手环移除</string>
+    <string name="editor_photos_taken_out">照片已移出</string>
+    <string name="editor_photos_fixed">无法重新调整位置</string>
+    <string name="editor_photos_fixed_info">此照片是在应用尚未保留发送副本时发送的。仍可显示或从手环移除；若要修改，请重新选择这张照片，并移除旧照片。</string>
+    <plurals name="editor_photos_choose_room">
+        <item quantity="other">选择照片 · 还可添加 %1$d 张</item>
+    </plurals>
+    <plurals name="editor_photos_add_room">
+        <item quantity="other">添加照片 · 还可添加 %1$d 张</item>
+    </plurals>
+    <string name="editor_photos_choose_full">选择照片 · 已满</string>
+    <string name="editor_photos_add_full">添加照片 · 已满</string>
+    <string name="editor_photos_ready_heading">待发送的修改</string>
+    <string name="editor_photos_ready_none">无</string>
+    <string name="editor_photos_send">发送到手环</string>
+    <string name="editor_photos_ready_info">根据“背景”“画布”“样式”与此手机上次发送的内容对比，列出发送后手环上的变化：新增、重新调整或移除的照片，当前显示的照片（“背景”中正在调整的那张），以及时钟。点按照片可调整位置。通过 Galaxy Wearable 发送的照片不会列出，也会保留。</string>
+    <plurals name="editor_photos_change_added">
+        <item quantity="other">%1$d 张新照片</item>
+    </plurals>
+    <plurals name="editor_photos_change_changed">
+        <item quantity="other">%1$d 张照片已重新调整</item>
+    </plurals>
+    <plurals name="editor_photos_change_removed">
+        <item quantity="other">%1$d 张照片将从手环移除</item>
+    </plurals>
+    <string name="editor_photos_change_shown">显示第 %1$d 张照片</string>
+    <string name="editor_photos_change_shown_own">显示表盘原有背景</string>
+    <string name="editor_photos_no_copy">无副本</string>
+    <string name="editor_photos_changing_label">已修改</string>
+    <string name="editor_photos_new_label">新增</string>
+    <string name="editor_photos_phase_show">请求手环显示照片</string>
+    <string name="editor_photos_shown_done">请求已发送。请查看手环上的照片表盘，然后恢复插件并在配套应用中重新连接。</string>
+    <string name="editor_photos_preparing">正在准备照片…</string>
+    <string name="editor_photos_phase_prepare">准备连接</string>
+    <string name="editor_photos_phase_find">查找手环</string>
+    <string name="editor_photos_phase_open">打开照片设置</string>
+    <string name="editor_photos_phase_send">发送照片</string>
+    <string name="editor_photos_phase_add">添加到照片表盘</string>
+    <string name="editor_photos_phase_remove">请求手环移除照片</string>
+    <string name="editor_photos_phase_done">请求已发送</string>
+    <string name="editor_photos_phase_photo">第 %1$d 张照片，共 %2$d 张 · %3$d%%</string>
+    <string name="editor_photos_done">请求已发送。请查看手环上的照片表盘。如果关闭过插件的“附近的设备”权限，请恢复权限，然后在配套应用中重新连接。</string>
+    <string name="editor_photos_done_legacy">请求已发送。请查看手环上的照片表盘，重新启用插件，然后在配套应用中重新连接。</string>
+    <string name="editor_photos_removed">移除请求已发送。请检查手环上的照片表盘，然后恢复插件并在配套应用中重新连接。</string>
+    <string name="editor_photos_about_label">关于照片表盘</string>
+    <string name="editor_photos_about">• 发送后，照片表盘会成为当前表盘。\n• 手环的响应会传给原厂插件，因此此应用只能确认请求已发送。\n• Galaxy Wearable 可能不会列出从此处发送的照片，在其照片页面保存可能会替换这些照片。\n• 每次发送均包含时钟，否则手环不会绘制时钟：优先使用所选时钟，其次使用上次发送的时钟，最后使用表盘默认时钟。可选项来自此手机上的手环插件。在“样式”中选择“无时钟”，即可发送不带时钟的表盘。\n• 照片表盘必须保留在手环的表盘列表中。它是预装表盘，但可以在手环上被移除。</string>
+    <string name="editor_photos_style_info">此手机上的手环插件提供的照片表盘样式，表示时钟的位置。预览使用“画布”中选定的时钟颜色。样式作用于整个表盘，与当前显示的照片无关，每次发送都会携带。选择“无时钟”会省略时钟设置，手环将不显示时钟。</string>
+    <string name="editor_photos_clock_info">手环支持的时钟颜色。颜色作用于整个表盘，与显示哪张照片无关，每次发送都会携带；未选择新颜色时沿用上次发送的颜色。</string>
+    <string name="editor_photos_clock_title">时钟</string>
+    <string name="editor_photos_clock_facts">%1$s · 第 %2$d 种颜色，共 %3$d 种</string>
+    <string name="editor_photos_clock_unavailable_short">无法在此更改</string>
+    <string name="editor_photos_no_clock">无时钟</string>
+    <string name="editor_photos_clock_off_info">此表盘已设为不显示时钟：发送时会省略时钟，手环也不会显示时钟。在“样式”中选择一个样式即可恢复。</string>
+    <string name="editor_photos_canvas_face_a11y">照片表盘，时钟已选中</string>
+    <string name="editor_photos_styles_unavailable">样式不可用</string>
+    <string name="editor_photos_styles_details">关于这些样式</string>
+    <string name="editor_photos_style_current">已选中 · 与上次发送一致</string>
+    <string name="editor_photos_style_current_changed">已选中 · 下次发送时生效</string>
+    <string name="editor_photos_clock_colour_a11y">时钟颜色 %1$d，共 %2$d 种，%3$s</string>
+    <string name="editor_photos_clock_unavailable">此手机上的手环插件未提供时钟选项，因此无法在此修改。每次发送仍会携带时钟，否则手环不会绘制：优先使用上次发送的时钟，否则使用表盘默认的白色样式 1。</string>
+    <string name="editor_photos_install_clock">时钟：样式 %1$d，颜色 %2$d</string>
+    <string name="editor_photos_install_clock_changed">时钟：样式 %1$d，颜色 %2$d，已修改</string>
+    <string name="editor_photos_install_no_clock">时钟：无</string>
+    <string name="editor_photos_install_no_clock_changed">时钟：无，已修改</string>
+    <string name="editor_photos_phase_clock">请求手环设置时钟</string>
+</resources>

@@ -1,5 +1,7 @@
 package dev.fitface.studio.feature.editor
 
+import dev.fitface.studio.core.ui.localizedMessage
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.rememberScrollState
@@ -132,7 +134,7 @@ internal fun DeleteStyleDialog(projectId: Long, style: String, protectedVariant:
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (state.busy) LinearProgressIndicator(Modifier.fillMaxWidth())
-                state.error?.let { Text(it, color = MaterialTheme.colorScheme.error) }
+                state.error?.let { Text(localizedMessage(it), color = MaterialTheme.colorScheme.error) }
                 state.review?.let { review ->
                     val snapshot = review.snapshot
                     when {

@@ -1,5 +1,9 @@
 package dev.fitface.studio.feature.editor
 
+import dev.fitface.studio.core.ui.localizedMessage
+
+import dev.fitface.studio.core.ui.rememberMessageTranslator
+
 import android.Manifest
 import android.app.Activity
 import android.content.Intent
@@ -263,11 +267,12 @@ fun EditorRoute(
     // changed this effect's key while `showSnackbar` was still suspended, which
     // cancelled it — so every editor failure appeared for one frame and vanished, and
     // a refused edit looked like a button that flickered and did nothing.
+    val translateMessage = rememberMessageTranslator()
     val message = state.error
     LaunchedEffect(message?.id) {
         if (message == null) return@LaunchedEffect
         try {
-            snackbar.showSnackbar(message.text)
+            snackbar.showSnackbar(translateMessage(message.text))
         } finally {
             viewModel.clearError(message.id)
         }
@@ -941,7 +946,7 @@ private fun EditorHeader(
         EditorPage.Inspector -> selected?.let {
             stringResource(
                 R.string.editor_subtitle_inspector,
-                it.category.label,
+                localizedMessage(it.category.label),
                 it.readingLabel(),
             )
         }
@@ -2794,7 +2799,7 @@ private fun WidgetRow(
                     stringResource(R.string.editor_selection_widget, widget.globalIndex),
                     style = MaterialTheme.typography.titleSmall,
                 )
-                MicroLabel(widget.category.label, color = MaterialTheme.colorScheme.tertiary)
+                MicroLabel(localizedMessage(widget.category.label), color = MaterialTheme.colorScheme.tertiary)
             }
             FlowRow(
                 modifier = Modifier.padding(top = 2.dp),
@@ -2916,7 +2921,7 @@ private fun WidgetThumbnail(
 @Composable
 private fun WidgetGuide.readingLabel(): String = when (val reading = sourceLabel) {
     // A label's reading is the constant zero; what it shows is its word.
-    is String -> label?.let { stringResource(R.string.editor_widget_label, it.text) } ?: reading
+    is String -> label?.let { stringResource(R.string.editor_widget_label, it.text) } ?: localizedMessage(reading)
     else -> if (followsReading) {
         stringResource(R.string.editor_widget_reading_unnamed, sequenceId)
     } else {
@@ -3085,7 +3090,7 @@ private fun WidgetFactTags(widget: WidgetGuide) {
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        FitTag(widget.category.label.uppercase(), MaterialTheme.colorScheme.tertiary, key = widget.globalIndex) {
+        FitTag(localizedMessage(widget.category.label).uppercase(), MaterialTheme.colorScheme.tertiary, key = widget.globalIndex) {
             InfoText(if (widget.label != null) stringResource(R.string.editor_label_detail) else widget.category.detail)
             // A no-outline widget's support message is its own tag's bubble, not repeated here.
             if (widget.placement == WidgetPlacement.CANVAS) InfoText(widget.supportMessage)
@@ -4329,7 +4334,7 @@ private fun AuditDetail(snapshot: EditorSnapshot, audit: EditAuditSummary) {
         if (snapshot.auditTouchedOnlyAod) {
             stringResource(
                 R.string.editor_audit_detail_aod,
-                audit.operation,
+                localizedMessage(audit.operation),
                 audit.changedPayloadBytes,
                 "${if (audit.sizeDelta >= 0) "+" else ""}${audit.sizeDelta}",
                 // The watch ignores a container over the ceiling, so how close this
@@ -4340,7 +4345,7 @@ private fun AuditDetail(snapshot: EditorSnapshot, audit: EditAuditSummary) {
         } else {
             stringResource(
                 R.string.editor_audit_detail,
-                audit.operation,
+                localizedMessage(audit.operation),
                 audit.changedPayloadBytes,
                 "${if (audit.sizeDelta >= 0) "+" else ""}${audit.sizeDelta}",
                 audit.changedStyles.size,
@@ -5166,7 +5171,7 @@ private fun ColumnScope.WatchSection(
             (delivery.isActive || delivery.phase == DirectInstallPhase.COMPLETE)
         if (!transferHasStatus && delivery.message != bannerMessage) {
             Text(
-                delivery.message,
+                localizedMessage(delivery.message),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite },
@@ -5725,7 +5730,7 @@ private fun TransferPanel(
                         state.phase == DirectInstallPhase.COMPLETE
                     val active = state.phase == phase
                     PhaseRow(
-                        label = label,
+                        label = localizedMessage(label),
                         detail = when {
                             phase == DirectInstallPhase.TRANSFERRING && active -> stringResource(
                                 R.string.editor_transfer_percent,
@@ -5896,7 +5901,7 @@ private fun PayloadReadout(state: DirectInstallState) {
     if (state.sha256 == null && state.faceId == null) return
     FitDetails(label = stringResource(R.string.editor_payload_heading)) {
         Text(
-            state.message,
+            localizedMessage(state.message),
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.fitText.secondary,
         )

@@ -1,5 +1,7 @@
 package dev.fitface.studio.feature.editor
 
+import dev.fitface.studio.core.ui.localizedMessage
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -63,7 +65,7 @@ internal fun FitControls(
             options.chunked(if (options.size > 3) 2 else options.size).forEach { row ->
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     row.forEach { option ->
-                        FitChip(option.name, fit == option, { onFit(option) }, Modifier.weight(1f),
+                        FitChip(localizedMessage(option.name), fit == option, { onFit(option) }, Modifier.weight(1f),
                             enabled && (fit == option || available(option)))
                     }
                 }

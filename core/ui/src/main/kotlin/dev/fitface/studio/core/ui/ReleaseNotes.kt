@@ -73,7 +73,7 @@ fun ReleaseNotes(groups: List<NotesGroup>, modifier: Modifier = Modifier, headin
         groups.forEachIndexed { index, group ->
             group.label?.let { label ->
                 Text(
-                    label,
+                    localizedMessage(label),
                     modifier = Modifier.padding(top = if (index == 0 && heading == null) 0.dp else 10.dp),
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.fitText.secondary,

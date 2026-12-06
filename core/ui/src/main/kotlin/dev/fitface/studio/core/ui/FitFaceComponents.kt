@@ -373,7 +373,7 @@ fun StatusBanner(
         Box(Modifier.width(2.dp).heightIn(min = 34.dp).background(color))
         Text(label, color = color, style = FitFaceType.numeric)
         Text(
-            message,
+            localizedMessage(message),
             modifier = Modifier.weight(1f),
             color = MaterialTheme.colorScheme.onSurface.copy(alpha = .82f),
             style = MaterialTheme.typography.bodyMedium,

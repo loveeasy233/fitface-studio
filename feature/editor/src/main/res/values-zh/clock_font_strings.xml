@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="editor_clock_font_open">时钟字体</string>
+    <string name="editor_subtitle_clock_font">选择时钟字体</string>
+    <string name="editor_clock_font_compare">按住表盘查看当前时钟</string>
+    <string name="editor_clock_font_face">重绘时钟后的表盘</string>
+    <string name="editor_clock_font_drawing">正在绘制…</string>
+    <string name="editor_clock_font_heading">字体</string>
+    <string name="editor_clock_font_choose">选择字体</string>
+    <string name="editor_clock_font_now">当前使用 %1$s</string>
+    <string name="editor_clock_font_own">当前使用表盘原有数字</string>
+    <string name="editor_clock_font_own_short">表盘原有数字</string>
+    <string name="editor_clock_font_file_note">下方是手机上的字体。选择的字体文件仅用于绘制时钟，不会保存。</string>
+    <string name="editor_clock_font_parts">重绘内容</string>
+    <string name="editor_clock_part_time">时和分</string>
+    <string name="editor_clock_part_seconds">秒</string>
+    <string name="editor_clock_part_second_zone">第二时区</string>
+    <string name="editor_clock_part_weekday">星期</string>
+    <string name="editor_clock_font_colour">颜色</string>
+    <string name="editor_clock_font_colour_detail">“原始颜色”会保留各部分的颜色。选择其他颜色时按指定颜色绘制，不按亮度着色。带底框的数字会保留底框，并在其上绘制。</string>
+    <string name="editor_clock_font_note">数字仍以图片形式保存，因此手环的显示与此处一致，并且仍能正常计时。尺寸和位置保持不变。星期名称按手机语言绘制，不再随手环语言变化。</string>
+    <string name="editor_clock_font_apply">应用字体</string>
+    <string name="editor_clock_font_detail">在%1$s中重绘时钟。</string>
+    <string name="editor_clock_font_undo">撤销可恢复修改；“编辑组件”中的“重置字体”可恢复表盘原有数字。</string>
+    <string name="editor_clock_font_detail_all">所有包含此时钟的样式</string>
+    <string name="editor_clock_font_section">字体</string>
+    <string name="editor_clock_font_body">这些数字本身是图片，因此可以用其他字体重绘，并且仍能正常计时。</string>
+    <string name="editor_clock_font_drawn_in">使用 %1$s 绘制。</string>
+    <string name="editor_clock_font_draw">使用其他字体绘制时钟</string>
+    <string name="editor_clock_font_reset">重置字体</string>
+    <string name="editor_edit_kind_clock_font">时钟字体</string>
+</resources>

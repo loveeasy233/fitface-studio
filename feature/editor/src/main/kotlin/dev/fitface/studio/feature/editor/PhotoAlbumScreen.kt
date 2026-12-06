@@ -1,5 +1,9 @@
 package dev.fitface.studio.feature.editor
 
+import dev.fitface.studio.core.ui.localizedMessage
+
+import dev.fitface.studio.core.ui.rememberMessageTranslator
+
 import android.Manifest
 import android.app.Activity
 import android.content.Intent
@@ -104,11 +108,12 @@ fun PhotoAlbumRoute(
         }
     }
     LifecycleEventEffect(Lifecycle.Event.ON_START) { viewModel.refreshEnvironment() }
+    val translateMessage = rememberMessageTranslator()
     val message = state.error
     LaunchedEffect(message?.id) {
         if (message == null) return@LaunchedEffect
         try {
-            snackbar.showSnackbar(message.text)
+            snackbar.showSnackbar(translateMessage(message.text))
         } finally {
             viewModel.clearError(message.id)
         }
@@ -517,7 +522,7 @@ private fun ColumnScope.PhotosInstallTab(
         AlbumTransferPanel(state, onSend, onRediscover)
     } else {
         if (delivery.message != stopped) {
-            Text(delivery.message, style = MaterialTheme.typography.bodySmall,
+            Text(localizedMessage(delivery.message), style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
         }
@@ -753,7 +758,7 @@ private fun AlbumTransferPanel(state: PhotoAlbumUiState, onSend: () -> Unit, onR
                     phases.forEachIndexed { index, (phase, label) ->
                         val active = delivery.phase == phase
                         PhaseRow(
-                            label = label,
+                            label = localizedMessage(label),
                             detail = if (phase == DirectInstallPhase.TRANSFERRING && active && progress != null) {
                                 stringResource(
                                     R.string.editor_photos_phase_photo,
@@ -810,7 +815,7 @@ private fun AlbumTransferPanel(state: PhotoAlbumUiState, onSend: () -> Unit, onR
                 )
             }
             delivery.isActive -> {
-                Text(delivery.message, style = MaterialTheme.typography.bodySmall,
+                Text(localizedMessage(delivery.message), style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite })
             }

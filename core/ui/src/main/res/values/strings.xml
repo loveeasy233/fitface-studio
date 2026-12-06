@@ -77,7 +77,7 @@
       a screen reader as the link's own description.
     -->
     <string name="ui_about_source_a11y">Project page: source, notices and releases</string>
-    <string name="ui_about_source_url" translatable="false">https://github.com/satvikgosai/fitface-studio</string>
+    <string name="ui_about_source_url" translatable="false">https://github.com/loveeasy233/fitface-studio</string>
 
     <!--
       The update flow. Two things the copy has to be honest about, because both surprise

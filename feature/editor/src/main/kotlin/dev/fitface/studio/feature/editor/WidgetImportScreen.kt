@@ -1,5 +1,7 @@
 package dev.fitface.studio.feature.editor
 
+import dev.fitface.studio.core.ui.localizedMessage
+
 import android.graphics.Bitmap
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.Canvas
@@ -692,7 +694,7 @@ private fun DonorSelectionPanel(
             Column(Modifier.weight(1f)) {
                 Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
                     Text(importWidgetName(widget), style = MaterialTheme.typography.titleSmall)
-                    MicroLabel(widget.category.label, color = MaterialTheme.colorScheme.tertiary)
+                    MicroLabel(localizedMessage(widget.category.label), color = MaterialTheme.colorScheme.tertiary)
                 }
                 Text(
                     stringResource(R.string.widget_import_widget_size, widget.width, widget.height),
@@ -827,7 +829,7 @@ private fun ImportSetPanel(
 @Composable
 private fun ImportPanelMessage(text: String?, warning: Boolean) {
     Text(
-        text.orEmpty(),
+        localizedMessage(text.orEmpty()),
         modifier = Modifier.fillMaxWidth(),
         minLines = 1,
         style = MaterialTheme.typography.bodySmall,
@@ -1041,7 +1043,7 @@ private fun DonorWidgetRow(
         Column(Modifier.weight(1f)) {
             Row(horizontalArrangement = Arrangement.spacedBy(7.dp)) {
                 Text(importWidgetName(widget), style = MaterialTheme.typography.titleSmall)
-                MicroLabel(widget.category.label, color = MaterialTheme.colorScheme.tertiary)
+                MicroLabel(localizedMessage(widget.category.label), color = MaterialTheme.colorScheme.tertiary)
             }
             Text(
                 stringResource(R.string.widget_import_widget_size, widget.width, widget.height),
@@ -1080,7 +1082,7 @@ private fun RefusedWidgetRow(widget: WidgetGuide, layer: WidgetImageLayer?, reas
         Column(Modifier.weight(1f)) {
             Text(importWidgetName(widget), style = MaterialTheme.typography.titleSmall,
                 color = MaterialTheme.fitText.secondary)
-            Text(reason, modifier = Modifier.padding(top = 2.dp),
+            Text(localizedMessage(reason), modifier = Modifier.padding(top = 2.dp),
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.fitText.secondary)
         }
     }
@@ -1186,7 +1188,7 @@ private fun ImportBatchRow(step: WidgetImportStep, name: String) {
         Column(Modifier.weight(1f)) {
             Text(name, style = MaterialTheme.typography.titleSmall)
             step.reason?.let {
-                Text(it, modifier = Modifier.padding(top = 3.dp),
+                Text(localizedMessage(it), modifier = Modifier.padding(top = 3.dp),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.error)
             }
@@ -1542,7 +1544,7 @@ internal fun importVariantLabel(variant: EditorVariant) = if (variant.kind == Va
  * page title.
  */
 @Composable
-private fun importWidgetName(widget: WidgetGuide): String = widget.sourceLabel
+private fun importWidgetName(widget: WidgetGuide): String = widget.sourceLabel?.let { localizedMessage(it) }
     ?.replaceFirstChar { it.titlecase(java.util.Locale.getDefault()) }
     ?: stringResource(R.string.widget_import_widget_number, widget.globalIndex)
 
