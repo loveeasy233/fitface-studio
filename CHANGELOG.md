@@ -27,8 +27,6 @@ How to write this changelog
   that strays from that.
 -->
 
-## Unreleased
-
 ## 0.3.3 (code `33`) — 2026-12-06
 
 Fixed:

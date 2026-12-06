@@ -1,0 +1,36 @@
+name: Build startup hotfix candidate
+
+# Produce an installable candidate for physical-device diagnosis while Check runs
+# the full test/lint suite and Android emulator test. Release publication must also
+# require a successful Check run for this exact source SHA.
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/build-startup-hotfix.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-provider: basic
+      - name: Test the affected modules and build the candidate
+        run: ./gradlew --no-daemon :core:model:testDebugUnitTest :core:ui:testDebugUnitTest :app:assembleDebug
+      - name: Keep the physical-device candidate
+        uses: actions/upload-artifact@v7
+        with:
+          name: startup-hotfix-candidate
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
